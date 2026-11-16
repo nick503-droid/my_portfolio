@@ -1,1038 +1,1740 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developer Portfolio</title>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome para íconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="./css/styles.css">
-    
-</head>
-<body>
-
-    <!-- Botón de cambio de idioma -->
-    <a href="index_es.html" class="fixed top-5 right-5 z-50 flex items-center gap-2 bg-gray-800 border border-gray-600 px-4 py-2 rounded-full hover:bg-white hover:text-black transition shadow-lg text-white no-underline">
-        <i class="fas fa-language"></i>
-        <span class="font-bold">ES</span>
-    </a>
-
-    <!-- SIDEBAR FIJO DE CONTACTOS (izquierda) - Solo visible en pantallas grandes -->
-    <div class="contacts-sidebar hidden lg:block">
-        <div class="text-center mb-6">
-            <p class="text-gray-400 text-sm font-semibold tracking-wider mb-4">CONTACTS</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Walter Ramirez | Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Full-stack developer based in El Salvador, focused on Laravel and Vue. Explore my projects in business management, time tracking and productivity."
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Walter Ramirez | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack developer based in El Salvador, focused on Laravel and Vue. Explore my projects in business management, time tracking and productivity."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_SV" />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="alternate" hreflang="es" href="index_es.html" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <link rel="stylesheet" href="./css/tailwind.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Walter Ramirez — Home"
+          >WR<span class="hidden sm:inline"> / Walter Ramirez</span></a
+        >
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="language-link"
+            href="index_es.html"
+            lang="es"
+            hreflang="es"
+            aria-label="Ver portafolio en español"
+            >ES</a
+          >
         </div>
-        
-        <div class="flex flex-col gap-6">
-            <!-- GitHub -->
-            <a href="https://github.com/nick503-droid" target="_blank" 
-               class="text-gray-400 hover:text-white transition text-2xl" 
-               title="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-            
-            <!-- LinkedIn -->
-            <a href="https://www.linkedin.com/in/walter-ramirez-b70288298/" target="_blank" 
-               class="text-gray-400 hover:text-white transition text-2xl" 
-               title="LinkedIn">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            
-            <!-- Email -->
-            <a href="mailto:walterrd503@gmail.com" 
-               class="text-gray-400 hover:text-white transition text-2xl" 
-               title="Email">
-                <i class="fas fa-envelope"></i>
-            </a>
-        </div>
-    </div>
-
-    <!-- SECCIÓN: HERO / PRESENTACIÓN -->
-    <section id="home" class="min-h-screen flex items-center fade-in">
-        <div class="container mx-auto px-6 lg:px-20 py-20">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                
-                <!-- LADO IZQUIERDO: Información personal -->
-                <div>
-                    <p class="text-gray-400 text-base md:text-lg mb-4">Hello, I'm</p>
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">Walter Ramirez</h1>
-                    <h2 class="text-xl md:text-2xl lg:text-3xl text-gray-400 mb-6">Software Developer</h2>
-                    
-                    <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
-                        Passionate about creating efficient and scalable software solutions. 
-                        I specialize in full-stack development with experience in modern web 
-                        technologies and database management.
-                    </p>
-                    
-                    <!-- Información de contacto - Responsiva -->
-                    <div class="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-3 sm:gap-4 text-gray-400 mb-8">
-                        <div class="flex items-center gap-2">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span class="text-sm md:text-base">El Salvador</span>
-                        </div>
-                        
-                        <span class="hidden sm:inline text-gray-600">|</span>
-
-                        <div class="flex items-center gap-2">
-                            <i class="fas fa-envelope"></i>
-                            <span class="text-sm md:text-base break-all">walterrd503@gmail.com</span>
-                        </div>
-                        
-                        <span class="hidden sm:inline text-gray-600">|</span>
-                        
-                        <!-- Botón Descargar CV -->
-                        <a href="./cv/CV Walter Ramirez_EN.pdf" download 
-                           class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base">
-                            <i class="fas fa-download"></i>
-                            Download CV
-                        </a>
-                    </div>
-                    
-                    <!-- Contactos visibles en móvil -->
-                    <div class="flex gap-6 lg:hidden">
-                        <a href="https://github.com/nick503-droid" target="_blank" 
-                           class="text-gray-400 hover:text-white transition text-2xl">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/walter-ramirez-b70288298/" target="_blank" 
-                           class="text-gray-400 hover:text-white transition text-2xl">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="mailto:walterrd503@gmail.com" 
-                           class="text-gray-400 hover:text-white transition text-2xl">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- LADO DERECHO: Foto de perfil -->
-                <div class="flex justify-center lg:justify-end">
-                    <div class="relative">
-                        <div class="w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-gray-700">
-                            <img src="./images/walter-ramirez-profile.png" 
-                                 alt="Profile" 
-                                 class="w-full h-full object-cover">
-                        </div>
-                    </div>
-                </div>
-                
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section id="home" class="hero flex items-center">
+        <div class="container mx-auto px-6 lg:px-20 py-16 md:py-20">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="text-gray-400 text-base md:text-lg mb-4">Hello, I'm</p>
+              <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                Walter Ramirez
+              </h1>
+              <h2 class="text-xl md:text-2xl lg:text-3xl text-gray-300 mb-6">
+                Full-Stack Developer
+              </h2>
+              <p
+                class="text-gray-300 text-base md:text-lg leading-relaxed mb-6"
+              >
+                I build management systems and applications that automate
+                processes with Laravel, Vue and relational databases. From cash
+                reconciliation to habit tracking, I focus on solving practical
+                problems.
+              </p>
+              <p class="text-gray-400 mb-6">
+                <i aria-hidden="true" class="fas fa-map-marker-alt"></i> El
+                Salvador
+              </p>
+              <div class="hero-actions flex flex-wrap gap-3 mb-8">
+                <a
+                  href="#projects"
+                  class="inline-flex items-center gap-2 bg-white text-black px-5 py-3 rounded-lg font-semibold hover:bg-gray-200 transition"
+                  >Explore projects
+                  <i aria-hidden="true" class="fas fa-arrow-down"></i
+                ></a>
+                <a
+                  href="./cv/CV Walter Ramirez_EN.pdf"
+                  download
+                  class="inline-flex items-center gap-2 border border-gray-600 text-white px-5 py-3 rounded-lg font-semibold hover:bg-gray-800 transition"
+                  ><i aria-hidden="true" class="fas fa-download"></i> Download
+                  CV</a
+                >
+              </div>
+              <div class="social-links flex flex-wrap items-center gap-5">
+                <a
+                  href="https://github.com/nick503-droid"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  ><i aria-hidden="true" class="fab fa-github"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/walter-ramirez-b70288298/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  ><i aria-hidden="true" class="fab fa-linkedin"></i
+                ></a>
+                <a href="mailto:walterrd503@gmail.com" class="email-link"
+                  ><i aria-hidden="true" class="fas fa-envelope"></i>
+                  <span>walterrd503@gmail.com</span></a
+                >
+              </div>
             </div>
+            <div class="flex justify-center lg:justify-end">
+              <img
+                src="./images/walter-ramirez-profile.png"
+                width="1024"
+                height="1024"
+                fetchpriority="high"
+                alt="Portrait of Walter Ramirez"
+                class="profile-image w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full object-cover border-4 border-gray-700"
+              />
+            </div>
+          </div>
         </div>
-    </section>
-
-    <!-- Separador de sección -->
-    <div class="section-divider h-px"></div>
-
-    <!-- SECCIÓN: ABOUT ME -->
-    <section id="about" class="py-20">
+      </section>
+      <div class="section-divider h-px"></div>
+      <section id="about" class="py-20">
         <div class="container mx-auto px-6 lg:px-20 max-w-5xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">About Me</h2>
-            <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
-            
-            <div class="text-gray-300 text-base md:text-lg leading-relaxed space-y-4">
-                <p>
-                    I'm a Software Development Technician with hands-on experience in building 
-                    web applications. I'm passionate about automating 
-                    processes and continuously learning new technologies to optimize solutions.
-                </p>
-                <p>
-                    My goal is to contribute to innovative projects where I can apply my knowledge 
-                    in programming, databases, and full-stack development, while continuing to grow 
-                    professionally in the technology field.
-                </p>
-                <p>
-                    I thrive in collaborative environments and enjoy tackling complex challenges 
-                    that push me to think creatively and deliver high-quality results.
-                </p>
-            </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+            About Me
+          </h2>
+          <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
+
+          <div
+            class="text-gray-300 text-base md:text-lg leading-relaxed space-y-4"
+          >
+            <p>
+              I'm a Software Development Technician with hands-on experience in
+              building web applications. I'm passionate about automating
+              processes and continuously learning new technologies to optimize
+              solutions.
+            </p>
+            <p>
+              My goal is to contribute to innovative projects where I can apply
+              my knowledge in programming, databases, and full-stack
+              development, while continuing to grow professionally in the
+              technology field.
+            </p>
+            <p>
+              I thrive in collaborative environments and enjoy tackling complex
+              challenges that push me to think creatively and deliver
+              high-quality results.
+            </p>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- Separador de sección -->
-    <div class="section-divider h-px"></div>
+      <!-- Separador de sección -->
+      <div class="section-divider h-px"></div>
 
-    <!-- SECCIÓN: FEATURED PROJECTS -->
-    <section id="projects" class="py-20">
+      <!-- SECCIÓN: FEATURED PROJECTS -->
+      <section id="projects" class="py-20">
         <div class="container mx-auto px-6 lg:px-20">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Featured Projects</h2>
-            <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
-            
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                
-                <!-- Proyecto 1 -->
-                <div class="project-card rounded-lg overflow-hidden cursor-pointer" 
-                     onclick="openModal('modal1')">
-                    <img src="./images/NutriTime.jpg" alt="Project 1" 
-                         class="w-full h-48 object-cover">
-                    
-                    <div class="p-4 md:p-6">
-                        <h3 class="text-lg md:text-xl font-bold mb-2">Nutri Time Frontend</h3>
-                        <p class="text-gray-400 text-sm mb-4">
-                            Frontend Web Application built with Vue.js for the Nutri Time platform,
-                            consuming a RESTful API and providing an intuitive interface for recipe browsing
-                            and user interaction.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Vue.js</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Axios</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Tailwind CSS</span>
-                        </div>
-                        
-                        <p class="text-gray-500 text-sm">View details</p>
-                    </div>
-                </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+            Featured Projects
+          </h2>
+          <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
 
-                <!-- Proyecto 2 -->
-                <div class="project-card rounded-lg overflow-hidden cursor-pointer" 
-                     onclick="openModal('modal2')">
-                    <img src="./images/larevel.png" alt="Project 2" 
-                         class="w-full h-48 object-cover">
-                    
-                    <div class="p-4 md:p-6">
-                        <h3 class="text-lg md:text-xl font-bold mb-2">RESTful Task API</h3>
-                        <p class="text-gray-400 text-sm mb-4">
-                            API developed in Laravel for task management with authentication 
-                            and full CRUD operations.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Laravel</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">MySQL</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Node.js</span>
-                        </div>
-                        
-                        <p class="text-gray-500 text-sm">View details</p>
-                    </div>
-                </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <article class="project-card rounded-lg overflow-hidden">
+              <img
+                loading="lazy"
+                decoding="async"
+                width="1906"
+                height="948"
+                src="./images/recicladora.png"
+                alt="Recycling ERP sign-in screen"
+                class="w-full h-48 object-cover"
+              />
 
-                <!-- Proyecto 3 -->
-                <div class="project-card rounded-lg overflow-hidden cursor-pointer" 
-                    onclick="openModal('modal3')">
-                    <img src="./images/recicladora.png" alt="Recycling System" 
-                        class="w-full h-48 object-cover">
-                    
-                    <div class="p-4 md:p-6">
-                        <h3 class="text-lg md:text-xl font-bold mb-2">Recycling Center ERP</h3>
-                        <p class="text-gray-400 text-sm mb-4">
-                            Comprehensive Full-Stack management system for a recycling company. 
-                            It handles sales, truck logistics, inventory, and financial reconciliation.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Vue.js 3</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Laravel 11</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">MySQL</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Tailwind CSS</span>
-                        </div>
-                        
-                        <p class="text-gray-500 text-sm">View details</p>
-                    </div>
-                </div>
-
-
-                <!-- Project 4: Enterprise WFM & Time Tracker -->
-                <div class="project-card rounded-lg overflow-hidden cursor-pointer" 
-                    onclick="openModal('modal4')">
-                    <img src="./images/Time_tracker.png" alt="Enterprise WFM & Time Tracker" 
-                        class="w-full h-48 object-cover">
-                    
-                    <div class="p-4 md:p-6">
-                        <h3 class="text-lg md:text-xl font-bold mb-2">Enterprise WFM & Time Tracker</h3>
-                        <p class="text-gray-400 text-sm mb-4">
-                            Robust Workforce Management platform built with Laravel, featuring automated shift auditing, concurrent database protections, and precise payroll reporting.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Laravel</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">PHP</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">MySQL</span>                        </div>
-                        
-                        <p class="text-gray-500 text-sm">View details</p>
-                    </div>
-                </div>
-
-                <!-- Project 5: LifeOS Daily Planner -->
-                <div class="project-card rounded-lg overflow-hidden cursor-pointer" 
-                    onclick="openModal('modal5')">
-                    <img src="./images/Daily_Habits.png" alt="LifeOS Daily Planner" 
-                        class="w-full h-48 object-cover">
-                    
-                    <div class="p-4 md:p-6">
-                        <h3 class="text-lg md:text-xl font-bold mb-2">LifeOS Daily Planner</h3>
-                        <p class="text-gray-400 text-sm mb-4">
-                            Mobile-first daily planner and habit tracking application built with Vue 3 and TypeScript, utilizing a local-first architecture for seamless offline performance and interactive time-blocking schedules.
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Vue.js</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Pinia</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Dexie.js</span>
-                            <span class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full">Tailwind CSS</span>
-                        </div>
-                        
-                        <p class="text-gray-500 text-sm">View details</p>
-                    </div>
-                </div>
-
-
-            </div>
-        </div>
-    </section>
-
-    
-
-    <!-- Modales para cada proyecto -->
-    
-    <!-- Modal Proyecto 1 -->
-    <div id="modal1" class="modal">
-        <div class="modal-content p-6 md:p-8">
-            <div class="flex justify-between items-start mb-6">
-                <h2 class="text-2xl md:text-3xl font-bold">Nutri Time Frontend</h2>
-                <button onclick="closeModal('modal1')" class="text-gray-400 hover:text-white text-2xl">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            
-            <img src="./images/NutriTime.jpg" alt="Project 1" 
-                 class="w-full rounded-lg mb-6">
-            
-            <!-- Tipo de proyecto -->
-            <div class="mb-6">
-                <span class="inline-block bg-purple-900 text-purple-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base">
-                    Academic Project
-                </span>
-            </div>
-            
-            <!-- Descripción completa -->
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Project Description</h3>
-                <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Built the entire frontend as an interactive and responsive Single Page Application (SPA)
-                    using Vue.js. The application consumes Laravel's RESTful API to display recipes,
-                    manage categories, and authenticate users.
+              <div class="p-4 md:p-6">
+                <h3
+                  id="modal3-card-title"
+                  class="text-lg md:text-xl font-bold mb-2"
+                >
+                  Recycling Center ERP
+                </h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Comprehensive Full-Stack management system for a recycling
+                  company. It handles sales, truck logistics, inventory, and
+                  financial reconciliation.
                 </p>
-            </div>
-            
-            <!-- Acciones realizadas -->
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">My Actions & Responsibilities</h3>
-                <ul class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base">
-                    <li>Built all user interface components (recipe cards, forms, navigation, layouts) with responsive design using Tailwind CSS</li>
-                    <li>Configured Axios with a centralized API client for secure communication with the Laravel backend</li>
-                    <li>Developed the interactive "Chef AI" chatbot component with continuous Markdown-formatted conversation history</li>
-                    <li>Implemented localStorage logic to persist chatbot messages and user sessions between visits</li>
-                </ul>
-            </div>
-            
-            <!-- Tecnologías -->
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Technologies Used</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vue.js</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vue Router</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Pinia</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Tailwind CSS</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Axios</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Node.js</span>
-                </div>
-            </div>
-            
-            <!-- Enlaces -->
-            <div class="flex gap-4">
-                <a href="https://github.com/nick503-droid/recipe_vue_front" target="_blank" 
-                   class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base">
-                    <i class="fab fa-github"></i> View Code
-                </a>
-            </div>
-        </div>
-    </div>
 
-    <!-- Modal Proyecto 2 -->
-    <div id="modal2" class="modal">
-        <div class="modal-content p-6 md:p-8">
-            <div class="flex justify-between items-start mb-6">
-                <h2 class="text-2xl md:text-3xl font-bold">RESTful Task API</h2>
-                <button onclick="closeModal('modal2')" class="text-gray-400 hover:text-white text-2xl">
-                    <i class="fas fa-times"></i>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Vue.js 3</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Laravel 11</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >MySQL</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Tailwind CSS</span
+                  >
+                </div>
+
+                <button
+                  type="button"
+                  class="project-trigger text-gray-300 text-sm"
+                  data-modal="modal3"
+                  aria-haspopup="dialog"
+                  aria-controls="modal3"
+                  aria-labelledby="modal3-card-title modal3-action"
+                >
+                  <span id="modal3-action">View details</span
+                  ><i aria-hidden="true" class="fas fa-arrow-right"></i>
                 </button>
-            </div>
-            
-            <img src="./images/larevel.png" alt="Project 2" 
-                 class="w-full rounded-lg mb-6">
-            
-            <div class="mb-6">
-                <span class="inline-block bg-purple-900 text-purple-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base">
-                    Academic Project
-                </span>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Project Description</h3>
-                <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Built the complete backend and RESTful API for the Nutri Time platform.
-                    The API manages all business logic, including CRUD functionality for recipes and categories, 
-                    and a full-stack user authentication system based on Laravel Sanctum. 
-                    Data persistence is handled with MySQL.
+              </div>
+            </article>
+
+            <article class="project-card rounded-lg overflow-hidden">
+              <img
+                loading="lazy"
+                decoding="async"
+                width="1919"
+                height="945"
+                src="./images/Time_tracker.png"
+                alt="Time tracking interface"
+                class="w-full h-48 object-cover"
+              />
+
+              <div class="p-4 md:p-6">
+                <h3
+                  id="modal4-card-title"
+                  class="text-lg md:text-xl font-bold mb-2"
+                >
+                  Enterprise WFM & Time Tracker
+                </h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Robust Workforce Management platform built with Laravel,
+                  featuring automated shift auditing, concurrent database
+                  protections, and precise payroll reporting.
                 </p>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">My Actions & Responsibilities</h3>
-                <ul class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base">
-                    <li>Designed and implemented RESTful API architecture and relational database schema in Laravel</li>
-                    <li>Developed and maintained CRUD endpoints for recipes and categories using the Model–Controller pattern and API Resources for structured JSON responses</li>
-                    <li>Created the "AI Chef" endpoint integrating Google Gemini API with dynamic prompt engineering and secure chat handling</li>
-                    <li>Built an internal Admin Panel with Blade and Tailwind CSS for intuitive data management without command-line interaction</li>
-                    <li>Configured CORS middleware to frontend communication with Vue</li>
-                </ul>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Technologies Used</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Laravel (PHP)</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">MySQL</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Laravel Sanctum</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Google's API (Gemini)</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">XAMPP</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Node.js</span>
-                </div>
-            </div>
-            
-            <div class="flex gap-4">
-                <a href="https://github.com/nick503-droid/recipe_laravel_back" target="_blank" 
-                   class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base">
-                    <i class="fab fa-github"></i> View Code
-                </a>
-            </div>
-        </div>
-    </div>
 
-    <!-- Modal Proyecto 3 -->
-    <div id="modal3" class="modal">
-        <div class="modal-content p-6 md:p-8">
-            <div class="flex justify-between items-start mb-6">
-                <h2 class="text-2xl md:text-3xl font-bold">Recycling Center ERP</h2>
-                <button onclick="closeModal('modal3')" class="text-gray-400 hover:text-white text-2xl">
-                    <i class="fas fa-times"></i>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Laravel</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >PHP</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >MySQL</span
+                  >
+                </div>
+
+                <button
+                  type="button"
+                  class="project-trigger text-gray-300 text-sm"
+                  data-modal="modal4"
+                  aria-haspopup="dialog"
+                  aria-controls="modal4"
+                  aria-labelledby="modal4-card-title modal4-action"
+                >
+                  <span id="modal4-action">View details</span
+                  ><i aria-hidden="true" class="fas fa-arrow-right"></i>
                 </button>
-            </div>
-            
-            <img src="./images/recicladora.png" alt="Recycling System Dashboard" 
-                class="w-full rounded-lg mb-6">
-            
-            <div class="mb-6">
-                <span class="inline-block bg-blue-900 text-blue-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base">
-                    Freelance Project
-                </span>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Project Description</h3>
-                <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Developed a comprehensive custom ERP solution to digitize the operations of "Recicladora Fernández". 
-                    The system replaced manual tracking with digital material entry, dynamic cost calculations, 
-                    and a critical "Daily Cash Closing" module that detects financial variances in real-time.
+              </div>
+            </article>
+
+            <article class="project-card rounded-lg overflow-hidden">
+              <img
+                loading="lazy"
+                decoding="async"
+                width="373"
+                height="833"
+                src="./images/Daily_Habits.png"
+                alt="LifeOS mobile daily timeline"
+                class="planner-preview w-full h-48 object-cover"
+              />
+
+              <div class="p-4 md:p-6">
+                <h3
+                  id="modal5-card-title"
+                  class="text-lg md:text-xl font-bold mb-2"
+                >
+                  LifeOS Daily Planner
+                </h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Mobile-first daily planner and habit tracking application
+                  built with Vue 3 and TypeScript, utilizing a local-first
+                  architecture for seamless offline performance and interactive
+                  time-blocking schedules.
                 </p>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Key Contributions</h3>
-                <ul class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base">
-                    <li>Architected a robust REST API using <strong>Laravel 11</strong> and a reactive <strong>Vue 3</strong> frontend.</li>
-                    <li>Engineered the "Cash Reconciliation" algorithm to compare system sales vs. physical cash.</li>
-                    <li>Implemented secure Role-Based Access Control (RBAC) to separate Admin and Accountant privileges.</li>
-                    <li>Integrated automated PDF invoice generation and Excel data exports.</li>
-                    <li>Managed production environment, database, and deployment via <strong>Railway.app</strong>.</li>
-                </ul>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Technologies Used</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vue.js 3</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Laravel 11</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Tailwind CSS</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">MySQL</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vuetify</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Railway</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Axios</span>
-                </div>
-            </div>
-            
-            <div class="flex gap-4">
-                <button class="flex items-center gap-2 bg-gray-800 text-gray-500 px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold cursor-not-allowed text-sm md:text-base">
-                    <i class="fab fa-github"></i> Private Code
-                </button>
-            </div>
-        </div>
-    </div>
 
-    <!-- Modal Project 4: Enterprise WFM & Time Tracker -->
-    <div id="modal4" class="modal">
-        <div class="modal-content p-6 md:p-8">
-            <div class="flex justify-between items-start mb-6">
-                <h2 class="text-2xl md:text-3xl font-bold">Enterprise WFM & Time Tracker</h2>
-                <button onclick="closeModal('modal4')" class="text-gray-400 hover:text-white text-2xl">
-                    <i class="fas fa-times"></i>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Vue.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Pinia</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Dexie.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Tailwind CSS</span
+                  >
+                </div>
+
+                <button
+                  type="button"
+                  class="project-trigger text-gray-300 text-sm"
+                  data-modal="modal5"
+                  aria-haspopup="dialog"
+                  aria-controls="modal5"
+                  aria-labelledby="modal5-card-title modal5-action"
+                >
+                  <span id="modal5-action">View details</span
+                  ><i aria-hidden="true" class="fas fa-arrow-right"></i>
                 </button>
-            </div>
-            
-            <img src="./images/Time_tracker.png" alt="Enterprise WFM & Time Tracker Dashboard" 
-                class="w-full rounded-lg mb-6">
-            
-            <div class="mb-6">
-                <span class="inline-block bg-green-900 text-green-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base">
-                    Personal Project
-                </span>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Project Description</h3>
-                <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Built a highly scalable Workforce Management and Time Tracking platform designed to automate employee attendance and financial payroll calculations. The system seamlessly handles complex operational scenarios, including overnight shifts crossing midnight, high-concurrency state changes, and automated data sanitization, ensuring zero margin of error for HR and Accounting departments.
+              </div>
+            </article>
+
+            <article class="project-card rounded-lg overflow-hidden">
+              <img
+                loading="lazy"
+                decoding="async"
+                width="1352"
+                height="682"
+                src="./images/NutriTime.jpg"
+                alt="Nutri Time recipe interface"
+                class="w-full h-48 object-cover"
+              />
+
+              <div class="p-4 md:p-6">
+                <h3
+                  id="modal1-card-title"
+                  class="text-lg md:text-xl font-bold mb-2"
+                >
+                  Nutri Time Frontend
+                </h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Frontend Web Application built with Vue.js for the Nutri Time
+                  platform, consuming a RESTful API and providing an intuitive
+                  interface for recipe browsing and user interaction.
                 </p>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">My Actions & Responsibilities</h3>
-                <ul class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base">
-                    <li>Engineered high-concurrency database protections utilizing pessimistic locking (lockForUpdate) and database transactions to prevent race conditions during simultaneous user interactions.</li>
-                    <li>Developed autonomous server-side maintenance routines (Cron Jobs) to dynamically audit and gracefully close abandoned "zombie" shifts based on strict maximum-hour limits.</li>
-                    <li>Implemented memory-efficient data export architectures utilizing query chunking to generate comprehensive CSV payroll reports without exceeding server RAM limits.</li>
-                    <li>Designed advanced temporal logic to accurately calculate active work durations, automatically resolving multi-day overnight shifts and transforming time logs into decimal formats for direct financial calculations.</li>
-                </ul>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Technologies Used</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Laravel</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">PHP</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">MySQL</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Blade</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Task Scheduling</span>
-                </div>
-            </div>
-            
-            <div class="flex gap-4">
-                <a href="https://github.com/nick503-droid/time-tracker" target="_blank"
-                   class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base">
-                    <i class="fab fa-github"></i> View Code
-                </a>
-            </div>
-        </div>
-    </div>
 
-    <!-- Modal Project 5: LifeOS Daily Planner -->
-    <div id="modal5" class="modal">
-        <div class="modal-content p-6 md:p-8">
-            <div class="flex justify-between items-start mb-6">
-                <h2 class="text-2xl md:text-3xl font-bold">LifeOS Daily Planner</h2>
-                <button onclick="closeModal('modal5')" class="text-gray-400 hover:text-white text-2xl">
-                    <i class="fas fa-times"></i>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Vue.js</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Axios</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Tailwind CSS</span
+                  >
+                </div>
+
+                <button
+                  type="button"
+                  class="project-trigger text-gray-300 text-sm"
+                  data-modal="modal1"
+                  aria-haspopup="dialog"
+                  aria-controls="modal1"
+                  aria-labelledby="modal1-card-title modal1-action"
+                >
+                  <span id="modal1-action">View details</span
+                  ><i aria-hidden="true" class="fas fa-arrow-right"></i>
                 </button>
-            </div>
-            
-            <img src="./images/Daily_Habits.png" alt="LifeOS Daily Planner Dashboard" 
-                class="w-full rounded-lg mb-6">
-            
-            <div class="mb-6">
-                <span class="inline-block bg-green-900 text-green-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base">
-                    Personal Project
-                </span>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Project Description</h3>
-                <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Built a comprehensive, local-first daily planner and habit tracking application designed as a mobile-optimized Single Page Application (SPA). The system enables users to architect their routines through a dynamic hourly timeline, persistently calculating gamification metrics, habit performance logs, and completion histories entirely client-side.
+              </div>
+            </article>
+
+            <article class="project-card rounded-lg overflow-hidden">
+              <img
+                loading="lazy"
+                decoding="async"
+                width="1919"
+                height="943"
+                src="./images/larevel.png"
+                alt="Nutri Time Laravel backend view"
+                class="w-full h-48 object-cover"
+              />
+
+              <div class="p-4 md:p-6">
+                <h3
+                  id="modal2-card-title"
+                  class="text-lg md:text-xl font-bold mb-2"
+                >
+                  Nutri Time Backend
+                </h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Recipe and category API with Laravel Sanctum authentication,
+                  Gemini integration and an admin panel.
                 </p>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">My Actions & Responsibilities</h3>
-                <ul class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base">
-                    <li>Designed and engineered a pixel-accurate hourly timeline grid utilizing absolute layout boundaries for interactive time-blocked habit slots.</li>
-                    <li>Implemented a high-performance local database layer using Dexie.js over IndexedDB to guarantee zero-latency data persistence and robust offline execution.</li>
-                    <li>Developed state-driven tracking logic with Pinia to dynamically synchronize habit configurations (custom color swatches, scheduling) across the presentation layer.</li>
-                    <li>Engineered real-time statistical algorithms with Day.js to calculate behavioral metrics, current/best completion streaks, and temporal history logs.</li>
-                    <li>Configured and packaged the reactive frontend with Capacitor to successfully compile the web build into a native, high-fidelity Android APK.</li>
-                </ul>
-            </div>
-            
-            <div class="mb-6">
-                <h3 class="text-lg md:text-xl font-semibold mb-3">Technologies Used</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vue.js</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Vue Router</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Pinia</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Dexie.js</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">TypeScript</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Tailwind CSS</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Capacitor</span>
-                    <span class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base">Day.js</span>
+
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Laravel</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >MySQL</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
+                    >Laravel Sanctum</span
+                  >
                 </div>
-            </div>
-            
-            <div class="flex gap-4">
-                <a href="https://github.com/nick503-droid/Daily_Planner" target="_blank"
-                   class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base">
-                    <i class="fab fa-github"></i> View Code
-                </a>
-            </div>
+
+                <button
+                  type="button"
+                  class="project-trigger text-gray-300 text-sm"
+                  data-modal="modal2"
+                  aria-haspopup="dialog"
+                  aria-controls="modal2"
+                  aria-labelledby="modal2-card-title modal2-action"
+                >
+                  <span id="modal2-action">View details</span
+                  ><i aria-hidden="true" class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </article>
+          </div>
         </div>
-    </div>
+      </section>
 
-    <!-- Separador de sección -->
-    <div class="section-divider h-px"></div>
+      <!-- Modales para cada proyecto -->
 
-    <!-- SECTION: TECHNICAL SKILLS -->
-        <section id="skills" class="py-20">
-            <div class="container mx-auto px-6 lg:px-20">
-                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Technical Skills</h2>
-                <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
-                
-                <!-- Programming Languages -->
-                <div class="mb-16">
-                    <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">Programming Languages</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8">
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-php text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">PHP</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-js text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">JavaScript</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-python text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Python</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-database text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">SQL</p>
-                        </div>
-                        
-                    </div>
-                </div>
-                
-                <!-- Frameworks & Libraries -->
-                <div class="mb-16">
-                    <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">Frameworks & Libraries</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8">
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-laravel text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Laravel</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-node text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Node.js</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-bootstrap text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Bootstrap</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-wind text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Tailwind CSS</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-vuejs text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Vue.js</p>
-                        </div>
+      <!-- Modal Proyecto 1 -->
+      <dialog
+        id="modal1"
+        class="modal"
+        aria-labelledby="modal1-title"
+        aria-modal="true"
+      >
+        <div class="modal-content p-6 md:p-8">
+          <div
+            class="modal-heading flex justify-between items-start gap-4 mb-6"
+          >
+            <h2 id="modal1-title" class="text-2xl md:text-3xl font-bold">
+              Nutri Time Frontend
+            </h2>
+            <button
+              type="button"
+              data-close-modal
+              aria-label="Close project"
+              autofocus
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i aria-hidden="true" class="fas fa-times"></i>
+            </button>
+          </div>
 
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <img src="https://cdn.simpleicons.org/nestjs/D1D5DB" alt="NestJS Logo" class="w-8 h-8 md:w-10 md:h-10">
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Nest.js</p>
-                        </div>
+          <figure class="project-figure mb-6">
+            <img
+              loading="lazy"
+              decoding="async"
+              width="1352"
+              height="682"
+              src="./images/NutriTime.jpg"
+              alt="Nutri Time recipe interface"
+              class="modal-image w-full rounded-lg"
+            />
+            <figcaption class="text-gray-400 text-sm mt-3">
+              Nutri Time interface for browsing recipes.
+            </figcaption>
+          </figure>
 
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-react text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">React</p>
-                        </div>
-                        
-                    </div>
-                </div>
-                
-                <!-- Databases -->
-                <div class="mb-16">
-                    <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">Databases</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8 justify-items-center">
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-database text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">MySQL</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-database text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">SQL Server</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-leaf text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">MongoDB</p>
-                        </div>
+          <!-- Tipo de proyecto -->
+          <div class="mb-6">
+            <span
+              class="inline-block bg-purple-900 text-purple-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base"
+            >
+              Academic Project
+            </span>
+          </div>
 
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <img src="https://cdn.simpleicons.org/supabase/D1D5DB" alt="Supabase Logo" class="w-8 h-8 md:w-10 md:h-10">
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Supabase</p>
-                        </div>
-                        
-                    </div>
-                </div>
-                
-                <!-- Tools & Environments -->
-                <div>
-                    <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">Tools & Environments</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8">
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-git-alt text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Git</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-github text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">GitHub</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fab fa-linux text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Linux</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-code text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">VS Code</p>
-                        </div>
-                        
-                        <div class="flex flex-col items-center">
-                            <div class="tech-icon mb-4">
-                                <i class="fas fa-terminal text-3xl md:text-4xl text-gray-300"></i>
-                            </div>
-                            <p class="font-semibold mb-1 text-sm md:text-base">Terminal</p>
-                        </div>
-                        
-                    </div>
-                </div>
+          <!-- Descripción completa -->
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Project Description
+            </h3>
+            <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+              Built the entire frontend as an interactive and responsive Single
+              Page Application (SPA) using Vue.js. The application consumes
+              Laravel's RESTful API to display recipes, manage categories, and
+              authenticate users.
+            </p>
+          </div>
+
+          <!-- Acciones realizadas -->
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              My Actions & Responsibilities
+            </h3>
+            <ul
+              class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base"
+            >
+              <li>
+                Built all user interface components (recipe cards, forms,
+                navigation, layouts) with responsive design using Tailwind CSS
+              </li>
+              <li>
+                Configured Axios with a centralized API client for secure
+                communication with the Laravel backend
+              </li>
+              <li>
+                Developed the interactive "Chef AI" chatbot component with
+                continuous Markdown-formatted conversation history
+              </li>
+              <li>
+                Implemented localStorage logic to persist chatbot messages and
+                user sessions between visits
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tecnologías -->
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Technologies Used
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vue.js</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vue Router</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Pinia</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Tailwind CSS</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Axios</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Node.js</span
+              >
             </div>
-        </section>
+          </div>
 
-    <!-- Separador de sección -->
-    <div class="section-divider h-px"></div>
+          <!-- Enlaces -->
+          <div class="flex gap-4">
+            <a
+              href="https://github.com/nick503-droid/recipe_vue_front"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+      </dialog>
 
-    <!-- SECCIÓN: EDUCATION -->
-    <section id="education" class="py-20 bg-gradient-to-br from-gray-900 to-black">
+      <!-- Modal Proyecto 2 -->
+      <dialog
+        id="modal2"
+        class="modal"
+        aria-labelledby="modal2-title"
+        aria-modal="true"
+      >
+        <div class="modal-content p-6 md:p-8">
+          <div
+            class="modal-heading flex justify-between items-start gap-4 mb-6"
+          >
+            <h2 id="modal2-title" class="text-2xl md:text-3xl font-bold">
+              Nutri Time Backend
+            </h2>
+            <button
+              type="button"
+              data-close-modal
+              aria-label="Close project"
+              autofocus
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i aria-hidden="true" class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <figure class="project-figure mb-6">
+            <img
+              loading="lazy"
+              decoding="async"
+              width="1919"
+              height="943"
+              src="./images/larevel.png"
+              alt="Nutri Time Laravel backend view"
+              class="modal-image w-full rounded-lg"
+            />
+            <figcaption class="text-gray-400 text-sm mt-3">
+              Nutri Time backend built with Laravel.
+            </figcaption>
+          </figure>
+
+          <div class="mb-6">
+            <span
+              class="inline-block bg-purple-900 text-purple-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base"
+            >
+              Academic Project
+            </span>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Project Description
+            </h3>
+            <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+              Built the complete backend and RESTful API for the Nutri Time
+              platform. The API manages all business logic, including CRUD
+              functionality for recipes and categories, and a full-stack user
+              authentication system based on Laravel Sanctum. Data persistence
+              is handled with MySQL.
+            </p>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              My Actions & Responsibilities
+            </h3>
+            <ul
+              class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base"
+            >
+              <li>
+                Designed and implemented RESTful API architecture and relational
+                database schema in Laravel
+              </li>
+              <li>
+                Developed and maintained CRUD endpoints for recipes and
+                categories using the Model–Controller pattern and API Resources
+                for structured JSON responses
+              </li>
+              <li>
+                Created the "AI Chef" endpoint integrating Google Gemini API
+                with dynamic prompt engineering and secure chat handling
+              </li>
+              <li>
+                Built an internal Admin Panel with Blade and Tailwind CSS for
+                intuitive data management without command-line interaction
+              </li>
+              <li>
+                Configured CORS middleware for communication with the Vue
+                frontend
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Technologies Used
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Laravel (PHP)</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >MySQL</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Laravel Sanctum</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Google's API (Gemini)</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >XAMPP</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Node.js</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a
+              href="https://github.com/nick503-droid/recipe_laravel_back"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Modal Proyecto 3 -->
+      <dialog
+        id="modal3"
+        class="modal"
+        aria-labelledby="modal3-title"
+        aria-modal="true"
+      >
+        <div class="modal-content p-6 md:p-8">
+          <div
+            class="modal-heading flex justify-between items-start gap-4 mb-6"
+          >
+            <h2 id="modal3-title" class="text-2xl md:text-3xl font-bold">
+              Recycling Center ERP
+            </h2>
+            <button
+              type="button"
+              data-close-modal
+              aria-label="Close project"
+              autofocus
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i aria-hidden="true" class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <figure class="project-figure mb-6">
+            <img
+              loading="lazy"
+              decoding="async"
+              width="1906"
+              height="948"
+              src="./images/recicladora.png"
+              alt="Recycling ERP sign-in screen"
+              class="modal-image w-full rounded-lg"
+            />
+            <figcaption class="text-gray-400 text-sm mt-3">
+              ERP sign-in screen. This project’s source code is private.
+            </figcaption>
+          </figure>
+
+          <div class="mb-6">
+            <span
+              class="inline-block bg-blue-900 text-blue-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base"
+            >
+              Freelance Project
+            </span>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Project Description
+            </h3>
+            <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+              Developed a comprehensive custom ERP solution to digitize the
+              operations of "Recicladora Fernández". The system replaced manual
+              tracking with digital material entry, dynamic cost calculations,
+              and a critical "Daily Cash Closing" module that detects financial
+              variances in real-time.
+            </p>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Key Contributions
+            </h3>
+            <ul
+              class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base"
+            >
+              <li>
+                Architected a robust REST API using
+                <strong>Laravel 11</strong> and a reactive
+                <strong>Vue 3</strong> frontend.
+              </li>
+              <li>
+                Engineered the "Cash Reconciliation" algorithm to compare system
+                sales vs. physical cash.
+              </li>
+              <li>
+                Implemented secure Role-Based Access Control (RBAC) to separate
+                Admin and Accountant privileges.
+              </li>
+              <li>
+                Integrated automated PDF invoice generation and Excel data
+                exports.
+              </li>
+              <li>
+                Managed production environment, database, and deployment via
+                <strong>Railway.app</strong>.
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Technologies Used
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vue.js 3</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Laravel 11</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Tailwind CSS</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >MySQL</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vuetify</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Railway</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Axios</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <p class="text-gray-400 text-sm">
+              <i aria-hidden="true" class="fas fa-lock"></i> Private code ·
+              Client project
+            </p>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Modal Project 4: Enterprise WFM & Time Tracker -->
+      <dialog
+        id="modal4"
+        class="modal"
+        aria-labelledby="modal4-title"
+        aria-modal="true"
+      >
+        <div class="modal-content p-6 md:p-8">
+          <div
+            class="modal-heading flex justify-between items-start gap-4 mb-6"
+          >
+            <h2 id="modal4-title" class="text-2xl md:text-3xl font-bold">
+              Enterprise WFM & Time Tracker
+            </h2>
+            <button
+              type="button"
+              data-close-modal
+              aria-label="Close project"
+              autofocus
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i aria-hidden="true" class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <figure class="project-figure mb-6">
+            <img
+              loading="lazy"
+              decoding="async"
+              width="1919"
+              height="945"
+              src="./images/Time_tracker.png"
+              alt="Time tracking interface"
+              class="modal-image w-full rounded-lg"
+            />
+            <figcaption class="text-gray-400 text-sm mt-3">
+              Time-tracking platform interface.
+            </figcaption>
+          </figure>
+
+          <div class="mb-6">
+            <span
+              class="inline-block bg-green-900 text-green-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base"
+            >
+              Personal Project
+            </span>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Project Description
+            </h3>
+            <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+              Built a highly scalable Workforce Management and Time Tracking
+              platform designed to automate employee attendance and financial
+              payroll calculations. The system seamlessly handles complex
+              operational scenarios, including overnight shifts crossing
+              midnight, high-concurrency state changes, and automated data
+              sanitization, to support HR and Accounting workflows.
+            </p>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              My Actions & Responsibilities
+            </h3>
+            <ul
+              class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base"
+            >
+              <li>
+                Engineered high-concurrency database protections utilizing
+                pessimistic locking (lockForUpdate) and database transactions to
+                prevent race conditions during simultaneous user interactions.
+              </li>
+              <li>
+                Developed autonomous server-side maintenance routines (Cron
+                Jobs) to dynamically audit and gracefully close abandoned
+                "zombie" shifts based on strict maximum-hour limits.
+              </li>
+              <li>
+                Implemented memory-efficient data export architectures utilizing
+                query chunking to generate comprehensive CSV payroll reports
+                without exceeding server RAM limits.
+              </li>
+              <li>
+                Designed advanced temporal logic to accurately calculate active
+                work durations, automatically resolving multi-day overnight
+                shifts and transforming time logs into decimal formats for
+                direct financial calculations.
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Technologies Used
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Laravel</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >PHP</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >MySQL</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Blade</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Task Scheduling</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a
+              href="https://github.com/nick503-droid/time-tracker"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Modal Project 5: LifeOS Daily Planner -->
+      <dialog
+        id="modal5"
+        class="modal"
+        aria-labelledby="modal5-title"
+        aria-modal="true"
+      >
+        <div class="modal-content p-6 md:p-8">
+          <div
+            class="modal-heading flex justify-between items-start gap-4 mb-6"
+          >
+            <h2 id="modal5-title" class="text-2xl md:text-3xl font-bold">
+              LifeOS Daily Planner
+            </h2>
+            <button
+              type="button"
+              data-close-modal
+              aria-label="Close project"
+              autofocus
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i aria-hidden="true" class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <figure class="project-figure mb-6">
+            <img
+              loading="lazy"
+              decoding="async"
+              width="373"
+              height="833"
+              src="./images/Daily_Habits.png"
+              alt="LifeOS mobile daily timeline"
+              class="modal-image w-full rounded-lg"
+            />
+            <figcaption class="text-gray-400 text-sm mt-3">
+              LifeOS mobile daily timeline.
+            </figcaption>
+          </figure>
+
+          <div class="mb-6">
+            <span
+              class="inline-block bg-green-900 text-green-200 px-4 py-2 rounded-lg font-semibold text-sm md:text-base"
+            >
+              Personal Project
+            </span>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Project Description
+            </h3>
+            <p class="text-gray-300 leading-relaxed text-sm md:text-base">
+              Built a comprehensive, local-first daily planner and habit
+              tracking application designed as a mobile-optimized Single Page
+              Application (SPA). The system enables users to architect their
+              routines through a dynamic hourly timeline, persistently
+              calculating gamification metrics, habit performance logs, and
+              completion histories entirely client-side.
+            </p>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              My Actions & Responsibilities
+            </h3>
+            <ul
+              class="list-disc list-inside text-gray-300 space-y-2 text-sm md:text-base"
+            >
+              <li>
+                Designed an interactive hourly timeline for organizing habits
+                into time blocks.
+              </li>
+              <li>
+                Implemented a high-performance local database layer using
+                Dexie.js over IndexedDB to store data on the device and support
+                offline use.
+              </li>
+              <li>
+                Developed state-driven tracking logic with Pinia to dynamically
+                synchronize habit configurations (custom color swatches,
+                scheduling) across the presentation layer.
+              </li>
+              <li>
+                Engineered real-time statistical algorithms with Day.js to
+                calculate behavioral metrics, current/best completion streaks,
+                and temporal history logs.
+              </li>
+              <li>
+                Configured and packaged the reactive frontend with Capacitor to
+                successfully compile the web build into an Android APK with
+                Capacitor.
+              </li>
+            </ul>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="text-lg md:text-xl font-semibold mb-3">
+              Technologies Used
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vue.js</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Vue Router</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Pinia</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Dexie.js</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >TypeScript</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Tailwind CSS</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Capacitor</span
+              >
+              <span
+                class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
+                >Day.js</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a
+              href="https://github.com/nick503-droid/Daily_Planner"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-2 bg-white text-black px-4 md:px-6 py-2 md:py-3 rounded-lg font-semibold hover:bg-gray-200 transition text-sm md:text-base"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i> View Code
+            </a>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Separador de sección -->
+      <div class="section-divider h-px"></div>
+
+      <!-- SECTION: TECHNICAL SKILLS -->
+      <section id="skills" class="py-20">
+        <div class="container mx-auto px-6 lg:px-20">
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+            Technical Skills
+          </h2>
+          <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
+
+          <!-- Programming Languages -->
+          <div class="mb-16">
+            <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">
+              Programming Languages
+            </h3>
+            <div
+              class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8"
+            >
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-php text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">PHP</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-js text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">
+                  JavaScript
+                </p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-python text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Python</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-database text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">SQL</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frameworks & Libraries -->
+          <div class="mb-16">
+            <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">
+              Frameworks & Libraries
+            </h3>
+            <div
+              class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8"
+            >
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-laravel text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Laravel</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-node text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Node.js</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-bootstrap text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Bootstrap</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-wind text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">
+                  Tailwind CSS
+                </p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-vuejs text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Vue.js</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <img
+                    src="https://cdn.simpleicons.org/nestjs/D1D5DB"
+                    alt="NestJS Logo"
+                    class="w-8 h-8 md:w-10 md:h-10"
+                  />
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Nest.js</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-react text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">React</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="mb-16">
+            <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">
+              Databases
+            </h3>
+            <div
+              class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8 justify-items-center"
+            >
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-database text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">MySQL</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-database text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">
+                  SQL Server
+                </p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-leaf text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">MongoDB</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <img
+                    src="https://cdn.simpleicons.org/supabase/D1D5DB"
+                    alt="Supabase Logo"
+                    class="w-8 h-8 md:w-10 md:h-10"
+                  />
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Supabase</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Environments -->
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold mb-8 text-center">
+              Tools & Environments
+            </h3>
+            <div
+              class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8"
+            >
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-git-alt text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Git</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-github text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">GitHub</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fab fa-linux text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Linux</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-code text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">VS Code</p>
+              </div>
+
+              <div class="flex flex-col items-center">
+                <div class="tech-icon mb-4">
+                  <i
+                    aria-hidden="true"
+                    class="fas fa-terminal text-3xl md:text-4xl text-gray-300"
+                  ></i>
+                </div>
+                <p class="font-semibold mb-1 text-sm md:text-base">Terminal</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Separador de sección -->
+      <div class="section-divider h-px"></div>
+
+      <!-- SECCIÓN: EDUCATION -->
+      <section
+        id="education"
+        class="py-20 bg-gradient-to-br from-gray-900 to-black"
+      >
         <div class="container mx-auto px-6 lg:px-20 max-w-4xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Education</h2>
-            <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
-            
-            <div class="space-y-6 md:space-y-8">
-                
-                <!-- Universidad -->
-                <div class="bg-black border border-gray-800 rounded-lg p-4 md:p-6">
-                    <div class="flex flex-col sm:flex-row items-start gap-4">
-                        <div class="text-white text-2xl md:text-3xl mt-1">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl md:text-2xl font-bold mb-2">Software Development Technician</h3>
-                            <p class="text-gray-400 mb-2 text-sm md:text-base">
-                                <i class="fas fa-university mr-2"></i>
-                                ITCA-FEPADE — Santa Tecla, La Libertad
-                            </p>
-                            <p class="text-gray-500 text-xs md:text-sm mb-3">
-                                <i class="far fa-calendar mr-2"></i>
-                                2024 - 2025
-                            </p>
-                            <p class="text-gray-300 text-sm md:text-base">
-                                Comprehensive training in web development, database management, and server administration.
-                                Gained hands-on experience through practical projects and internships.
-                            </p>
-                        </div>
-                    </div>
-                </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+            Education
+          </h2>
+          <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
 
-                <!-- Bachillerato -->
-                <div class="bg-black border border-gray-800 rounded-lg p-4 md:p-6">
-                    <div class="flex flex-col sm:flex-row items-start gap-4">
-                        <div class="text-white text-2xl md:text-3xl mt-1">
-                            <i class="fas fa-school"></i>
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl md:text-2xl font-bold mb-2">High School Diploma</h3>
-                            <p class="text-gray-400 mb-2 text-sm md:text-base">
-                                <i class="fas fa-school mr-2"></i>
-                                National Institute Heber Remberto Trujillo Días
-                            </p>
-                            <p class="text-gray-500 text-xs md:text-sm mb-3">
-                                <i class="far fa-calendar mr-2"></i>
-                                2021 - 2023
-                            </p>
-                            <p class="text-gray-300 text-sm md:text-base">
-                                I completed my high school studies with a focus on "Technical Accounting Option".
-                            </p>
-                        </div>
-                    </div>
+          <div class="space-y-6 md:space-y-8">
+            <!-- Universidad -->
+            <div class="bg-black border border-gray-800 rounded-lg p-4 md:p-6">
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl mt-1">
+                  <i aria-hidden="true" class="fas fa-graduation-cap"></i>
                 </div>
-
+                <div class="flex-1">
+                  <h3 class="text-xl md:text-2xl font-bold mb-2">
+                    Software Development Technician
+                  </h3>
+                  <p class="text-gray-400 mb-2 text-sm md:text-base">
+                    <i aria-hidden="true" class="fas fa-university mr-2"></i>
+                    ITCA-FEPADE — Santa Tecla, La Libertad
+                  </p>
+                  <p class="text-gray-500 text-xs md:text-sm mb-3">
+                    <i aria-hidden="true" class="far fa-calendar mr-2"></i>
+                    2024 - 2025
+                  </p>
+                  <p class="text-gray-300 text-sm md:text-base">
+                    Comprehensive training in web development, database
+                    management, and server administration. Gained hands-on
+                    experience through practical projects and internships.
+                  </p>
+                </div>
+              </div>
             </div>
+
+            <!-- Bachillerato -->
+            <div class="bg-black border border-gray-800 rounded-lg p-4 md:p-6">
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl mt-1">
+                  <i aria-hidden="true" class="fas fa-school"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-xl md:text-2xl font-bold mb-2">
+                    High School Diploma
+                  </h3>
+                  <p class="text-gray-400 mb-2 text-sm md:text-base">
+                    <i aria-hidden="true" class="fas fa-school mr-2"></i>
+                    National Institute Heber Remberto Trujillo Días
+                  </p>
+                  <p class="text-gray-500 text-xs md:text-sm mb-3">
+                    <i aria-hidden="true" class="far fa-calendar mr-2"></i>
+                    2021 - 2023
+                  </p>
+                  <p class="text-gray-300 text-sm md:text-base">
+                    I completed my high school studies with a focus on
+                    "Technical Accounting Option".
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- Separador de sección -->
-    <div class="section-divider h-px"></div>
+      <!-- Separador de sección -->
+      <div class="section-divider h-px"></div>
 
-    <!-- SECCIÓN: CERTIFICATIONS / COURSES -->
-    <section id="certifications" class="py-20">
+      <!-- SECCIÓN: CERTIFICATIONS / COURSES -->
+      <section id="certifications" class="py-20">
         <div class="container mx-auto px-6 lg:px-20 max-w-5xl">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Certifications & Courses</h2>
-            <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
-            
-            <div class="grid md:grid-cols-2 gap-4 md:gap-6">
-                
-                <!-- Certification 1 -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>      
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">Django, Angular, Python, MySql, ChatGPT IA - Full Stack App!</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
-                                <p class="text-gray-500 text-xs mb-4">2025</p>
-                                
-                                <a href="https://www.udemy.com/certificate/UC-0fb6494b-b826-4780-8ed9-95da82451f4a/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+            Certifications & Courses
+          </h2>
+          <div class="w-20 h-1 bg-white mx-auto mb-12"></div>
 
-                    <!-- Certification 2 -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">Frontend Development with JavaScript</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
-                                <p class="text-gray-500 text-xs mb-4">2026</p>
-                                
-                                <div class="flex items-center gap-2 text-xs md:text-sm text-blue-400">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate (In progress)
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+          <div class="grid md:grid-cols-2 gap-4 md:gap-6">
+            <!-- Certification 1 -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    Django, Angular, Python, MySql, ChatGPT IA - Full Stack App!
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
+                  <p class="text-gray-500 text-xs mb-4">2025</p>
 
-                    <!-- Certification 3 -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">TypeScript: Your Complete Guide and Handbook.</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
-                                <p class="text-gray-500 text-xs mb-4">2025</p>
-                                
-                                <a href="https://www.udemy.com/certificate/UC-4d82060f-7cd7-470d-99ad-2a5bf7e3e1cd/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certification 4 -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">GIT+GitHub: Complete Version Control System from Scratch</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
-                                <p class="text-gray-500 text-xs mb-4">2025</p>
-                                
-                                <a href="https://www.udemy.com/certificate/UC-5816b05b-e471-4893-b8f2-e8a798d389e9/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                
-                    <!-- Certification 5: Curso de Supabase Avanzado -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">Advanced Supabase Course</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
-                                <p class="text-gray-500 text-xs mb-4">2026</p>
-                                
-                                <a href="https://platzi.com/p/walterrd503/curso/12559-course/diploma/detalle/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certification 6: Curso de Supabase -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">Supabase Course</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
-                                <p class="text-gray-500 text-xs mb-4">2026</p>
-                                
-                                <a href="https://platzi.com/p/walterrd503/curso/12544-course/diploma/detalle/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certification 7: JavaScript Fundamentals -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">JavaScript Fundamentals Course</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
-                                <p class="text-gray-500 text-xs mb-4">2026</p>
-                                
-                                <a href="https://platzi.com/p/walterrd503/curso/10266-course/diploma/detalle/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certification 8: Backend with NestJS -->
-                    <div class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6">
-                        <div class="flex flex-col sm:flex-row items-start gap-4">
-                            <div class="text-white text-2xl md:text-3xl">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                            <div class="flex-1">
-                                <h3 class="text-base md:text-xl font-bold mb-2">Backend with NestJS Course</h3>
-                                <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
-                                <p class="text-gray-500 text-xs mb-4">2026</p>
-                                
-                                <a href="https://platzi.com/p/walterrd503/curso/12215-course/diploma/detalle/" target="_blank" 
-                                class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    View Certificate
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
+                  <a
+                    href="https://www.udemy.com/certificate/UC-0fb6494b-b826-4780-8ed9-95da82451f4a/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
             </div>
-        </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer class="bg-black border-t border-gray-800 py-8">
-        <div class="container mx-auto px-6 text-center">
-            <p class="text-gray-400 mb-2 text-sm md:text-base">© 2025 Walter Ramirez. All rights reserved.</p>
-            <p class="text-gray-500 text-xs md:text-sm">Let's connect — open to collaboration and new opportunities.</p>
+            <!-- Certification 2 -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    Frontend Development with JavaScript
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
+                  <p class="text-gray-500 text-xs mb-4">2026</p>
 
-            <!-- Enlaces adicionales en footer para móviles -->
-            <div class="flex justify-center gap-6 mt-6 lg:hidden">
-                <a href="https://github.com/nick503-droid" target="_blank" 
-                   class="text-gray-400 hover:text-white transition text-xl">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/walter-ramirez-b70288298/" target="_blank" 
-                   class="text-gray-400 hover:text-white transition text-xl">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="mailto:walterrd503@gmail.com" 
-                   class="text-gray-400 hover:text-white transition text-xl">
-                    <i class="fas fa-envelope"></i>
-                </a>
+                  <div
+                    class="flex items-center gap-2 text-xs md:text-sm text-blue-400"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    In progress
+                  </div>
+                </div>
+              </div>
             </div>
+
+            <!-- Certification 3 -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    TypeScript: Your Complete Guide and Handbook.
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
+                  <p class="text-gray-500 text-xs mb-4">2025</p>
+
+                  <a
+                    href="https://www.udemy.com/certificate/UC-4d82060f-7cd7-470d-99ad-2a5bf7e3e1cd/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certification 4 -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    GIT+GitHub: Complete Version Control System from Scratch
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Udemy</p>
+                  <p class="text-gray-500 text-xs mb-4">2025</p>
+
+                  <a
+                    href="https://www.udemy.com/certificate/UC-5816b05b-e471-4893-b8f2-e8a798d389e9/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certification 5: Curso de Supabase Avanzado -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    Advanced Supabase Course
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
+                  <p class="text-gray-500 text-xs mb-4">2026</p>
+
+                  <a
+                    href="https://platzi.com/p/walterrd503/curso/12559-course/diploma/detalle/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certification 6: Curso de Supabase -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    Supabase Course
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
+                  <p class="text-gray-500 text-xs mb-4">2026</p>
+
+                  <a
+                    href="https://platzi.com/p/walterrd503/curso/12544-course/diploma/detalle/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certification 7: JavaScript Fundamentals -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    JavaScript Fundamentals Course
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
+                  <p class="text-gray-500 text-xs mb-4">2026</p>
+
+                  <a
+                    href="https://platzi.com/p/walterrd503/curso/10266-course/diploma/detalle/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certification 8: Backend with NestJS -->
+            <div
+              class="bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-lg p-4 md:p-6"
+            >
+              <div class="flex flex-col sm:flex-row items-start gap-4">
+                <div class="text-white text-2xl md:text-3xl">
+                  <i aria-hidden="true" class="fas fa-certificate"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-base md:text-xl font-bold mb-2">
+                    Backend with NestJS Course
+                  </h3>
+                  <p class="text-gray-400 text-xs md:text-sm mb-2">Platzi</p>
+                  <p class="text-gray-500 text-xs mb-4">2026</p>
+
+                  <a
+                    href="https://platzi.com/p/walterrd503/curso/12215-course/diploma/detalle/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-xs md:text-sm text-blue-400 hover:text-blue-300 transition"
+                  >
+                    <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+                    View Certificate
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
+    </main>
+    <footer id="contact" class="border-t border-gray-800 py-14">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">Let’s talk</h2>
+        <p class="text-gray-400 mb-6">
+          Open to collaborations and new development opportunities.
+        </p>
+        <a href="mailto:walterrd503@gmail.com" class="contact-email"
+          >walterrd503@gmail.com <span aria-hidden="true">↗</span></a
+        >
+        <div class="social-links flex justify-center gap-6 my-8">
+          <a
+            href="https://github.com/nick503-droid"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><i aria-hidden="true" class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/walter-ramirez-b70288298/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><i aria-hidden="true" class="fab fa-linkedin"></i
+          ></a>
+        </div>
+        <p class="text-gray-400 text-sm">
+          © <span data-current-year>2026</span> Walter Ramirez. All rights
+          reserved.
+        </p>
+      </div>
     </footer>
-
-    <script src="./js/main.js"></script>
-</body>
-</html>-center">
+  </body>
+</html>

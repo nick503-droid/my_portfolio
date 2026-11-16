@@ -1,0 +1,13 @@
+{
+  "name": "walter-ramirez-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual portfolio of Walter Ramirez, full-stack developer.",
+  "scripts": {
+    "build": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --minify",
+    "dev:css": "tailwindcss -i ./css/input.css -o ./css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
+  }
+}

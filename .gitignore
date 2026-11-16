@@ -2,14 +2,12 @@
 # Node / NPM
 # ===========================
 node_modules/
-package-lock.json
 
 # ===========================
 # Astro / Lunar-Light (tema no usado en el portfolio)
 # ===========================
 lunar-light/
 astro.config.mjs
-package.json
 
 # ===========================
 # Build output
@@ -45,3 +43,8 @@ Thumbs.db
 .idea/
 *.suo
 *.user
+
+# Local review artifacts and temporary Office files
+artifacts/
+~$*
+~WRL*.tmp
