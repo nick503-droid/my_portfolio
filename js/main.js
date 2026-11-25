@@ -110,13 +110,8 @@ document.querySelectorAll("[data-modal]").forEach((trigger) => {
     if (!(modal instanceof HTMLDialogElement) || modal.open) return;
     modalTriggers.set(modal, trigger);
     savedOverflow = document.body.style.overflow;
-    const cardGallery = trigger
-      .closest("article")
-      ?.querySelector("[data-gallery]");
     const modalGallery = modal.querySelector("[data-gallery]");
-    galleryControllers
-      .get(modalGallery)
-      ?.show(galleryControllers.get(cardGallery)?.current ?? 0);
+    galleryControllers.get(modalGallery)?.show(0);
     modal.showModal();
     document.body.style.overflow = "hidden";
     modal.querySelector(".modal-content").scrollTop = 0;

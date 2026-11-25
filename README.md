@@ -38,7 +38,7 @@ Los iconos de Font Awesome y dos logotipos de tecnologías todavía se cargan de
 
 ## Capturas y enlaces
 
-Cada proyecto tiene un carrusel en su tarjeta y otro en su diálogo de detalles. Las flechas, los selectores y las teclas izquierda/derecha, Inicio y Fin permiten recorrer las imágenes. En pantallas táctiles se puede deslizar horizontalmente. La galería de detalles incluye miniaturas y enlaces a las capturas completas; al abrirla conserva la imagen elegida en la tarjeta. No hay reproducción automática.
+Cada tarjeta muestra una sola imagen de portada. Al pulsar la portada o «Ver detalles» se abre el proyecto con su carrusel, siempre desde la primera captura. Los controles semitransparentes, las miniaturas y las teclas izquierda/derecha, Inicio y Fin permiten recorrer las imágenes. En pantallas táctiles se puede deslizar horizontalmente. Cada imagen del carrusel enlaza a la captura completa. No hay reproducción automática.
 
 Las 19 capturas de `images/projects/` se tomaron el 25 de noviembre de 2026 desde los sistemas locales indicados por el propietario. `images/projects/captures.json` registra qué proyecto, ruta y descripción corresponden a cada imagen:
 
