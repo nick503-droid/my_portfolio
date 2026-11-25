@@ -170,15 +170,197 @@
 
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             <article class="project-card rounded-lg overflow-hidden">
-              <img
-                loading="lazy"
-                decoding="async"
-                width="1906"
-                height="948"
-                src="./images/recicladora.png"
-                alt="Pantalla de acceso del ERP de reciclaje"
-                class="w-full h-48 object-cover"
-              />
+              <div
+                class="project-gallery gallery-card"
+                data-gallery="modal3"
+                role="region"
+                aria-roledescription="carrusel"
+                aria-label="Capturas de Recycling Center ERP"
+              >
+                <div class="gallery-slides" id="card-modal3-slides">
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="1 de 4"
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal3"
+                      aria-haspopup="dialog"
+                      aria-controls="modal3"
+                      aria-label="Ver Recycling Center ERP: Gestión de inventario y materiales"
+                    >
+                      <img
+                        src="./images/projects/recycling/inventory.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Gestión de inventario y materiales"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Gestión de inventario y materiales
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="2 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal3"
+                      aria-haspopup="dialog"
+                      aria-controls="modal3"
+                      aria-label="Ver Recycling Center ERP: Historial y resumen de ventas"
+                    >
+                      <img
+                        src="./images/projects/recycling/sales.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Historial y resumen de ventas"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Historial y resumen de ventas
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="3 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal3"
+                      aria-haspopup="dialog"
+                      aria-controls="modal3"
+                      aria-label="Ver Recycling Center ERP: Cierre diario y conciliación de caja"
+                    >
+                      <img
+                        src="./images/projects/recycling/cash-closing.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Cierre diario y conciliación de caja"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Cierre diario y conciliación de caja
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="4 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal3"
+                      aria-haspopup="dialog"
+                      aria-controls="modal3"
+                      aria-label="Ver Recycling Center ERP: Registro de ventas con detalle de productos"
+                    >
+                      <img
+                        src="./images/projects/recycling/new-sale.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Registro de ventas con detalle de productos"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Registro de ventas con detalle de productos
+                    </figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="-1"
+                    aria-label="Imagen anterior"
+                    aria-controls="card-modal3-slides"
+                  >
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <span
+                    class="gallery-count"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    >1 / 4</span
+                  >
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="1"
+                    aria-label="Imagen siguiente"
+                    aria-controls="card-modal3-slides"
+                  >
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+                <div
+                  class="gallery-picker"
+                  role="group"
+                  aria-label="Elegir captura"
+                >
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="0"
+                    aria-label="Mostrar captura 1: Gestión de inventario y materiales"
+                    aria-controls="card-modal3-slides"
+                    aria-current="true"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="1"
+                    aria-label="Mostrar captura 2: Historial y resumen de ventas"
+                    aria-controls="card-modal3-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="2"
+                    aria-label="Mostrar captura 3: Cierre diario y conciliación de caja"
+                    aria-controls="card-modal3-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="3"
+                    aria-label="Mostrar captura 4: Registro de ventas con detalle de productos"
+                    aria-controls="card-modal3-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
 
               <div class="p-4 md:p-6">
                 <h3
@@ -200,7 +382,7 @@
                   >
                   <span
                     class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
-                    >Laravel 11</span
+                    >Laravel 12</span
                   >
                   <span
                     class="px-3 py-1 bg-gray-800 text-gray-300 text-xs rounded-full"
@@ -227,15 +409,197 @@
             </article>
 
             <article class="project-card rounded-lg overflow-hidden">
-              <img
-                loading="lazy"
-                decoding="async"
-                width="1919"
-                height="945"
-                src="./images/Time_tracker.png"
-                alt="Interfaz de control de tiempo"
-                class="w-full h-48 object-cover"
-              />
+              <div
+                class="project-gallery gallery-card"
+                data-gallery="modal4"
+                role="region"
+                aria-roledescription="carrusel"
+                aria-label="Capturas de Enterprise WFM &amp; Time Tracker"
+              >
+                <div class="gallery-slides" id="card-modal4-slides">
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="1 de 4"
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal4"
+                      aria-haspopup="dialog"
+                      aria-controls="modal4"
+                      aria-label="Ver Enterprise WFM &amp; Time Tracker: Monitoreo y reporte de tiempos"
+                    >
+                      <img
+                        src="./images/projects/time-tracker/monitoring.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Monitoreo y reporte de tiempos"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Monitoreo y reporte de tiempos
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="2 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal4"
+                      aria-haspopup="dialog"
+                      aria-controls="modal4"
+                      aria-label="Ver Enterprise WFM &amp; Time Tracker: Historial de jornadas y tiempos cobrables"
+                    >
+                      <img
+                        src="./images/projects/time-tracker/shift-history.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Historial de jornadas y tiempos cobrables"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Historial de jornadas y tiempos cobrables
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="3 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal4"
+                      aria-haspopup="dialog"
+                      aria-controls="modal4"
+                      aria-label="Ver Enterprise WFM &amp; Time Tracker: Directorio y gestión de empleados"
+                    >
+                      <img
+                        src="./images/projects/time-tracker/employees.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Directorio y gestión de empleados"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Directorio y gestión de empleados
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="4 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal4"
+                      aria-haspopup="dialog"
+                      aria-controls="modal4"
+                      aria-label="Ver Enterprise WFM &amp; Time Tracker: Centro de exportación de nómina"
+                    >
+                      <img
+                        src="./images/projects/time-tracker/reports.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Centro de exportación de nómina"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Centro de exportación de nómina
+                    </figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="-1"
+                    aria-label="Imagen anterior"
+                    aria-controls="card-modal4-slides"
+                  >
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <span
+                    class="gallery-count"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    >1 / 4</span
+                  >
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="1"
+                    aria-label="Imagen siguiente"
+                    aria-controls="card-modal4-slides"
+                  >
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+                <div
+                  class="gallery-picker"
+                  role="group"
+                  aria-label="Elegir captura"
+                >
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="0"
+                    aria-label="Mostrar captura 1: Monitoreo y reporte de tiempos"
+                    aria-controls="card-modal4-slides"
+                    aria-current="true"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="1"
+                    aria-label="Mostrar captura 2: Historial de jornadas y tiempos cobrables"
+                    aria-controls="card-modal4-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="2"
+                    aria-label="Mostrar captura 3: Directorio y gestión de empleados"
+                    aria-controls="card-modal4-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="3"
+                    aria-label="Mostrar captura 4: Centro de exportación de nómina"
+                    aria-controls="card-modal4-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
 
               <div class="p-4 md:p-6">
                 <h3
@@ -280,28 +644,209 @@
             </article>
 
             <article class="project-card rounded-lg overflow-hidden">
-              <img
-                loading="lazy"
-                decoding="async"
-                width="373"
-                height="833"
-                src="./images/Daily_Habits.png"
-                alt="Agenda móvil de LifeOS"
-                class="planner-preview w-full h-48 object-cover"
-              />
+              <div
+                class="project-gallery gallery-card"
+                data-gallery="modal5"
+                role="region"
+                aria-roledescription="carrusel"
+                aria-label="Capturas de LifeOS Daily Planner — Lumo"
+              >
+                <div class="gallery-slides" id="card-modal5-slides">
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="1 de 4"
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal5"
+                      aria-haspopup="dialog"
+                      aria-controls="modal5"
+                      aria-label="Ver LifeOS Daily Planner — Lumo: Lumo: vista actual de hábitos del día"
+                    >
+                      <img
+                        src="./images/projects/lumo/day.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Lumo: vista actual de hábitos del día"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Lumo: vista actual de hábitos del día
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="2 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal5"
+                      aria-haspopup="dialog"
+                      aria-controls="modal5"
+                      aria-label="Ver LifeOS Daily Planner — Lumo: Bienvenida de la nueva experiencia Lumo"
+                    >
+                      <img
+                        src="./images/projects/lumo/welcome.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Bienvenida de la nueva experiencia Lumo"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Bienvenida de la nueva experiencia Lumo
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="3 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal5"
+                      aria-haspopup="dialog"
+                      aria-controls="modal5"
+                      aria-label="Ver LifeOS Daily Planner — Lumo: Plan semanal y horarios reservados"
+                    >
+                      <img
+                        src="./images/projects/lumo/plan.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Plan semanal y horarios reservados"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Plan semanal y horarios reservados
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="4 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal5"
+                      aria-haspopup="dialog"
+                      aria-controls="modal5"
+                      aria-label="Ver LifeOS Daily Planner — Lumo: Exploración de ideas y hábitos"
+                    >
+                      <img
+                        src="./images/projects/lumo/explore.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Exploración de ideas y hábitos"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Exploración de ideas y hábitos
+                    </figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="-1"
+                    aria-label="Imagen anterior"
+                    aria-controls="card-modal5-slides"
+                  >
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <span
+                    class="gallery-count"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    >1 / 4</span
+                  >
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="1"
+                    aria-label="Imagen siguiente"
+                    aria-controls="card-modal5-slides"
+                  >
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+                <div
+                  class="gallery-picker"
+                  role="group"
+                  aria-label="Elegir captura"
+                >
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="0"
+                    aria-label="Mostrar captura 1: Lumo: vista actual de hábitos del día"
+                    aria-controls="card-modal5-slides"
+                    aria-current="true"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="1"
+                    aria-label="Mostrar captura 2: Bienvenida de la nueva experiencia Lumo"
+                    aria-controls="card-modal5-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="2"
+                    aria-label="Mostrar captura 3: Plan semanal y horarios reservados"
+                    aria-controls="card-modal5-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="3"
+                    aria-label="Mostrar captura 4: Exploración de ideas y hábitos"
+                    aria-controls="card-modal5-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
 
               <div class="p-4 md:p-6">
                 <h3
                   id="modal5-card-title"
                   class="text-lg md:text-xl font-bold mb-2"
                 >
-                  LifeOS Daily Planner
+                  LifeOS Daily Planner · Lumo
                 </h3>
                 <p class="text-gray-400 text-sm mb-4">
-                  Planificador diario y rastreador de hábitos mobile-first
-                  construido con Vue 3 y TypeScript, con arquitectura
-                  local-first para rendimiento offline y bloques de tiempo
-                  interactivos.
+                  Nueva experiencia Lumo: hábitos personales, plan semanal,
+                  horarios reservados y seguimiento del progreso. Vue,
+                  TypeScript y datos locales para usarla sin conexión.
                 </p>
 
                 <div class="flex flex-wrap gap-2 mb-4">
@@ -338,15 +883,197 @@
             </article>
 
             <article class="project-card rounded-lg overflow-hidden">
-              <img
-                loading="lazy"
-                decoding="async"
-                width="1352"
-                height="682"
-                src="./images/NutriTime.jpg"
-                alt="Interfaz de recetas de Nutri Time"
-                class="w-full h-48 object-cover"
-              />
+              <div
+                class="project-gallery gallery-card"
+                data-gallery="modal1"
+                role="region"
+                aria-roledescription="carrusel"
+                aria-label="Capturas de Nutri Time Frontend"
+              >
+                <div class="gallery-slides" id="card-modal1-slides">
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="1 de 4"
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal1"
+                      aria-haspopup="dialog"
+                      aria-controls="modal1"
+                      aria-label="Ver Nutri Time Frontend: Presentación de Nutri Time"
+                    >
+                      <img
+                        src="./images/projects/nutri-frontend/home.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Presentación de Nutri Time"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Presentación de Nutri Time
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="2 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal1"
+                      aria-haspopup="dialog"
+                      aria-controls="modal1"
+                      aria-label="Ver Nutri Time Frontend: Catálogo de recetas"
+                    >
+                      <img
+                        src="./images/projects/nutri-frontend/catalog.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Catálogo de recetas"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Catálogo de recetas
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="3 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal1"
+                      aria-haspopup="dialog"
+                      aria-controls="modal1"
+                      aria-label="Ver Nutri Time Frontend: Detalle de una receta de demostración"
+                    >
+                      <img
+                        src="./images/projects/nutri-frontend/recipe.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Detalle de una receta de demostración"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Detalle de una receta de demostración
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="4 de 4"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal1"
+                      aria-haspopup="dialog"
+                      aria-controls="modal1"
+                      aria-label="Ver Nutri Time Frontend: Colecciones y categorías"
+                    >
+                      <img
+                        src="./images/projects/nutri-frontend/collections.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Colecciones y categorías"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Colecciones y categorías
+                    </figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="-1"
+                    aria-label="Imagen anterior"
+                    aria-controls="card-modal1-slides"
+                  >
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <span
+                    class="gallery-count"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    >1 / 4</span
+                  >
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="1"
+                    aria-label="Imagen siguiente"
+                    aria-controls="card-modal1-slides"
+                  >
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+                <div
+                  class="gallery-picker"
+                  role="group"
+                  aria-label="Elegir captura"
+                >
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="0"
+                    aria-label="Mostrar captura 1: Presentación de Nutri Time"
+                    aria-controls="card-modal1-slides"
+                    aria-current="true"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="1"
+                    aria-label="Mostrar captura 2: Catálogo de recetas"
+                    aria-controls="card-modal1-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="2"
+                    aria-label="Mostrar captura 3: Detalle de una receta de demostración"
+                    aria-controls="card-modal1-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="3"
+                    aria-label="Mostrar captura 4: Colecciones y categorías"
+                    aria-controls="card-modal1-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
 
               <div class="p-4 md:p-6">
                 <h3
@@ -392,15 +1119,160 @@
             </article>
 
             <article class="project-card rounded-lg overflow-hidden">
-              <img
-                loading="lazy"
-                decoding="async"
-                width="1919"
-                height="943"
-                src="./images/larevel.png"
-                alt="Vista del backend Laravel de Nutri Time"
-                class="w-full h-48 object-cover"
-              />
+              <div
+                class="project-gallery gallery-card"
+                data-gallery="modal2"
+                role="region"
+                aria-roledescription="carrusel"
+                aria-label="Capturas de Nutri Time Backend"
+              >
+                <div class="gallery-slides" id="card-modal2-slides">
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="1 de 3"
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal2"
+                      aria-haspopup="dialog"
+                      aria-controls="modal2"
+                      aria-label="Ver Nutri Time Backend: Panel de administración de recetas"
+                    >
+                      <img
+                        src="./images/projects/nutri-backend/recipes.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Panel de administración de recetas"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Panel de administración de recetas
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="2 de 3"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal2"
+                      aria-haspopup="dialog"
+                      aria-controls="modal2"
+                      aria-label="Ver Nutri Time Backend: Administración de categorías"
+                    >
+                      <img
+                        src="./images/projects/nutri-backend/categories.jpg"
+                        width="1280"
+                        height="720"
+                        alt="Administración de categorías"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Administración de categorías
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="gallery-slide"
+                    role="group"
+                    aria-roledescription="diapositiva"
+                    aria-label="3 de 3"
+                    hidden
+                  >
+                    <button
+                      type="button"
+                      class="gallery-image gallery-open"
+                      data-modal="modal2"
+                      aria-haspopup="dialog"
+                      aria-controls="modal2"
+                      aria-label="Ver Nutri Time Backend: Editor de recetas e integración de IA"
+                    >
+                      <img
+                        src="./images/projects/nutri-backend/editor.jpg"
+                        width="1265"
+                        height="712"
+                        alt="Editor de recetas e integración de IA"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                    <figcaption class="gallery-caption">
+                      Editor de recetas e integración de IA
+                    </figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="-1"
+                    aria-label="Imagen anterior"
+                    aria-controls="card-modal2-slides"
+                  >
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <span
+                    class="gallery-count"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                    >1 / 3</span
+                  >
+                  <button
+                    type="button"
+                    class="gallery-arrow"
+                    data-gallery-step="1"
+                    aria-label="Imagen siguiente"
+                    aria-controls="card-modal2-slides"
+                  >
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+                <div
+                  class="gallery-picker"
+                  role="group"
+                  aria-label="Elegir captura"
+                >
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="0"
+                    aria-label="Mostrar captura 1: Panel de administración de recetas"
+                    aria-controls="card-modal2-slides"
+                    aria-current="true"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="1"
+                    aria-label="Mostrar captura 2: Administración de categorías"
+                    aria-controls="card-modal2-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                  <button
+                    type="button"
+                    class="gallery-choice"
+                    data-gallery-index="2"
+                    aria-label="Mostrar captura 3: Editor de recetas e integración de IA"
+                    aria-controls="card-modal2-slides"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
 
               <div class="p-4 md:p-6">
                 <h3
@@ -473,20 +1345,225 @@
             </button>
           </div>
 
-          <figure class="project-figure mb-6">
-            <img
-              loading="lazy"
-              decoding="async"
-              width="1352"
-              height="682"
-              src="./images/NutriTime.jpg"
-              alt="Interfaz de recetas de Nutri Time"
-              class="modal-image w-full rounded-lg"
-            />
-            <figcaption class="text-gray-400 text-sm mt-3">
-              Interfaz de Nutri Time para explorar recetas.
-            </figcaption>
-          </figure>
+          <div
+            class="project-gallery gallery-modal"
+            data-gallery="modal1"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Capturas de Nutri Time Frontend"
+          >
+            <div class="gallery-slides" id="modal-modal1-slides">
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 4"
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-frontend/home.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Presentación de Nutri Time"
+                >
+                  <img
+                    src="./images/projects/nutri-frontend/home.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Presentación de Nutri Time"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Presentación de Nutri Time
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-frontend/catalog.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Catálogo de recetas"
+                >
+                  <img
+                    src="./images/projects/nutri-frontend/catalog.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Catálogo de recetas"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Catálogo de recetas
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-frontend/recipe.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Detalle de una receta de demostración"
+                >
+                  <img
+                    src="./images/projects/nutri-frontend/recipe.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Detalle de una receta de demostración"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Detalle de una receta de demostración
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="4 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-frontend/collections.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Colecciones y categorías"
+                >
+                  <img
+                    src="./images/projects/nutri-frontend/collections.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Colecciones y categorías"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Colecciones y categorías
+                </figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="-1"
+                aria-label="Imagen anterior"
+                aria-controls="modal-modal1-slides"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <span
+                class="gallery-count"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                >1 / 4</span
+              >
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="1"
+                aria-label="Imagen siguiente"
+                aria-controls="modal-modal1-slides"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div
+              class="gallery-picker"
+              role="group"
+              aria-label="Elegir captura"
+            >
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="0"
+                aria-label="Mostrar captura 1: Presentación de Nutri Time"
+                aria-controls="modal-modal1-slides"
+                aria-current="true"
+              >
+                <img
+                  src="./images/projects/nutri-frontend/home.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="1"
+                aria-label="Mostrar captura 2: Catálogo de recetas"
+                aria-controls="modal-modal1-slides"
+              >
+                <img
+                  src="./images/projects/nutri-frontend/catalog.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="2"
+                aria-label="Mostrar captura 3: Detalle de una receta de demostración"
+                aria-controls="modal-modal1-slides"
+              >
+                <img
+                  src="./images/projects/nutri-frontend/recipe.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="3"
+                aria-label="Mostrar captura 4: Colecciones y categorías"
+                aria-controls="modal-modal1-slides"
+              >
+                <img
+                  src="./images/projects/nutri-frontend/collections.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            </div>
+            <p class="gallery-note">
+              Capturas de la versión local con datos de demostración. Pulsa una
+              imagen para verla completa.
+            </p>
+          </div>
 
           <!-- Tipo de proyecto -->
           <div class="mb-6">
@@ -610,20 +1687,182 @@
             </button>
           </div>
 
-          <figure class="project-figure mb-6">
-            <img
-              loading="lazy"
-              decoding="async"
-              width="1919"
-              height="943"
-              src="./images/larevel.png"
-              alt="Vista del backend Laravel de Nutri Time"
-              class="modal-image w-full rounded-lg"
-            />
-            <figcaption class="text-gray-400 text-sm mt-3">
-              Backend de Nutri Time desarrollado con Laravel.
-            </figcaption>
-          </figure>
+          <div
+            class="project-gallery gallery-modal"
+            data-gallery="modal2"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Capturas de Nutri Time Backend"
+          >
+            <div class="gallery-slides" id="modal-modal2-slides">
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 3"
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-backend/recipes.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Panel de administración de recetas"
+                >
+                  <img
+                    src="./images/projects/nutri-backend/recipes.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Panel de administración de recetas"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Panel de administración de recetas
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 3"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-backend/categories.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Administración de categorías"
+                >
+                  <img
+                    src="./images/projects/nutri-backend/categories.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Administración de categorías"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Administración de categorías
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 3"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/nutri-backend/editor.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Editor de recetas e integración de IA"
+                >
+                  <img
+                    src="./images/projects/nutri-backend/editor.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Editor de recetas e integración de IA"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Editor de recetas e integración de IA
+                </figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="-1"
+                aria-label="Imagen anterior"
+                aria-controls="modal-modal2-slides"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <span
+                class="gallery-count"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                >1 / 3</span
+              >
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="1"
+                aria-label="Imagen siguiente"
+                aria-controls="modal-modal2-slides"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div
+              class="gallery-picker"
+              role="group"
+              aria-label="Elegir captura"
+            >
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="0"
+                aria-label="Mostrar captura 1: Panel de administración de recetas"
+                aria-controls="modal-modal2-slides"
+                aria-current="true"
+              >
+                <img
+                  src="./images/projects/nutri-backend/recipes.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="1"
+                aria-label="Mostrar captura 2: Administración de categorías"
+                aria-controls="modal-modal2-slides"
+              >
+                <img
+                  src="./images/projects/nutri-backend/categories.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="2"
+                aria-label="Mostrar captura 3: Editor de recetas e integración de IA"
+                aria-controls="modal-modal2-slides"
+              >
+                <img
+                  src="./images/projects/nutri-backend/editor.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            </div>
+            <p class="gallery-note">
+              Capturas de la versión local con datos de demostración. Pulsa una
+              imagen para verla completa.
+            </p>
+          </div>
 
           <div class="mb-6">
             <span
@@ -749,20 +1988,225 @@
             </button>
           </div>
 
-          <figure class="project-figure mb-6">
-            <img
-              loading="lazy"
-              decoding="async"
-              width="1906"
-              height="948"
-              src="./images/recicladora.png"
-              alt="Pantalla de acceso del ERP de reciclaje"
-              class="modal-image w-full rounded-lg"
-            />
-            <figcaption class="text-gray-400 text-sm mt-3">
-              Pantalla de acceso del ERP. El código de este proyecto es privado.
-            </figcaption>
-          </figure>
+          <div
+            class="project-gallery gallery-modal"
+            data-gallery="modal3"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Capturas de Recycling Center ERP"
+          >
+            <div class="gallery-slides" id="modal-modal3-slides">
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 4"
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/recycling/inventory.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Gestión de inventario y materiales"
+                >
+                  <img
+                    src="./images/projects/recycling/inventory.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Gestión de inventario y materiales"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Gestión de inventario y materiales
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/recycling/sales.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Historial y resumen de ventas"
+                >
+                  <img
+                    src="./images/projects/recycling/sales.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Historial y resumen de ventas"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Historial y resumen de ventas
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/recycling/cash-closing.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Cierre diario y conciliación de caja"
+                >
+                  <img
+                    src="./images/projects/recycling/cash-closing.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Cierre diario y conciliación de caja"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Cierre diario y conciliación de caja
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="4 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/recycling/new-sale.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Registro de ventas con detalle de productos"
+                >
+                  <img
+                    src="./images/projects/recycling/new-sale.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Registro de ventas con detalle de productos"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Registro de ventas con detalle de productos
+                </figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="-1"
+                aria-label="Imagen anterior"
+                aria-controls="modal-modal3-slides"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <span
+                class="gallery-count"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                >1 / 4</span
+              >
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="1"
+                aria-label="Imagen siguiente"
+                aria-controls="modal-modal3-slides"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div
+              class="gallery-picker"
+              role="group"
+              aria-label="Elegir captura"
+            >
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="0"
+                aria-label="Mostrar captura 1: Gestión de inventario y materiales"
+                aria-controls="modal-modal3-slides"
+                aria-current="true"
+              >
+                <img
+                  src="./images/projects/recycling/inventory.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="1"
+                aria-label="Mostrar captura 2: Historial y resumen de ventas"
+                aria-controls="modal-modal3-slides"
+              >
+                <img
+                  src="./images/projects/recycling/sales.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="2"
+                aria-label="Mostrar captura 3: Cierre diario y conciliación de caja"
+                aria-controls="modal-modal3-slides"
+              >
+                <img
+                  src="./images/projects/recycling/cash-closing.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="3"
+                aria-label="Mostrar captura 4: Registro de ventas con detalle de productos"
+                aria-controls="modal-modal3-slides"
+              >
+                <img
+                  src="./images/projects/recycling/new-sale.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            </div>
+            <p class="gallery-note">
+              Capturas de la versión local con datos de demostración. Pulsa una
+              imagen para verla completa.
+            </p>
+          </div>
 
           <div class="mb-6">
             <span
@@ -794,7 +2238,7 @@
             >
               <li>
                 Arquitectura de una API REST robusta usando
-                <strong>Laravel 11</strong> y un frontend reactivo en
+                <strong>Laravel 12</strong> y un frontend reactivo en
                 <strong>Vue 3</strong>.
               </li>
               <li>
@@ -827,7 +2271,7 @@
               >
               <span
                 class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
-                >Laravel 11</span
+                >Laravel 12</span
               >
               <span
                 class="px-3 md:px-4 py-2 bg-gray-800 rounded-lg text-sm md:text-base"
@@ -886,20 +2330,225 @@
             </button>
           </div>
 
-          <figure class="project-figure mb-6">
-            <img
-              loading="lazy"
-              decoding="async"
-              width="1919"
-              height="945"
-              src="./images/Time_tracker.png"
-              alt="Interfaz de control de tiempo"
-              class="modal-image w-full rounded-lg"
-            />
-            <figcaption class="text-gray-400 text-sm mt-3">
-              Vista de la plataforma de control de tiempo.
-            </figcaption>
-          </figure>
+          <div
+            class="project-gallery gallery-modal"
+            data-gallery="modal4"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Capturas de Enterprise WFM &amp; Time Tracker"
+          >
+            <div class="gallery-slides" id="modal-modal4-slides">
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 4"
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/time-tracker/monitoring.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Monitoreo y reporte de tiempos"
+                >
+                  <img
+                    src="./images/projects/time-tracker/monitoring.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Monitoreo y reporte de tiempos"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Monitoreo y reporte de tiempos
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/time-tracker/shift-history.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Historial de jornadas y tiempos cobrables"
+                >
+                  <img
+                    src="./images/projects/time-tracker/shift-history.jpg"
+                    width="1265"
+                    height="712"
+                    alt="Historial de jornadas y tiempos cobrables"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Historial de jornadas y tiempos cobrables
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/time-tracker/employees.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Directorio y gestión de empleados"
+                >
+                  <img
+                    src="./images/projects/time-tracker/employees.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Directorio y gestión de empleados"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Directorio y gestión de empleados
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="4 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/time-tracker/reports.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Centro de exportación de nómina"
+                >
+                  <img
+                    src="./images/projects/time-tracker/reports.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Centro de exportación de nómina"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Centro de exportación de nómina
+                </figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="-1"
+                aria-label="Imagen anterior"
+                aria-controls="modal-modal4-slides"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <span
+                class="gallery-count"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                >1 / 4</span
+              >
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="1"
+                aria-label="Imagen siguiente"
+                aria-controls="modal-modal4-slides"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div
+              class="gallery-picker"
+              role="group"
+              aria-label="Elegir captura"
+            >
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="0"
+                aria-label="Mostrar captura 1: Monitoreo y reporte de tiempos"
+                aria-controls="modal-modal4-slides"
+                aria-current="true"
+              >
+                <img
+                  src="./images/projects/time-tracker/monitoring.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="1"
+                aria-label="Mostrar captura 2: Historial de jornadas y tiempos cobrables"
+                aria-controls="modal-modal4-slides"
+              >
+                <img
+                  src="./images/projects/time-tracker/shift-history.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="2"
+                aria-label="Mostrar captura 3: Directorio y gestión de empleados"
+                aria-controls="modal-modal4-slides"
+              >
+                <img
+                  src="./images/projects/time-tracker/employees.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="3"
+                aria-label="Mostrar captura 4: Centro de exportación de nómina"
+                aria-controls="modal-modal4-slides"
+              >
+                <img
+                  src="./images/projects/time-tracker/reports.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            </div>
+            <p class="gallery-note">
+              Capturas de la versión local con datos de demostración. Pulsa una
+              imagen para verla completa.
+            </p>
+          </div>
 
           <div class="mb-6">
             <span
@@ -1008,7 +2657,7 @@
             class="modal-heading flex justify-between items-start gap-4 mb-6"
           >
             <h2 id="modal5-title" class="text-2xl md:text-3xl font-bold">
-              LifeOS Daily Planner
+              LifeOS Daily Planner · Lumo
             </h2>
             <button
               type="button"
@@ -1021,20 +2670,225 @@
             </button>
           </div>
 
-          <figure class="project-figure mb-6">
-            <img
-              loading="lazy"
-              decoding="async"
-              width="373"
-              height="833"
-              src="./images/Daily_Habits.png"
-              alt="Agenda móvil de LifeOS"
-              class="modal-image w-full rounded-lg"
-            />
-            <figcaption class="text-gray-400 text-sm mt-3">
-              Vista móvil de la agenda de LifeOS.
-            </figcaption>
-          </figure>
+          <div
+            class="project-gallery gallery-modal"
+            data-gallery="modal5"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Capturas de LifeOS Daily Planner — Lumo"
+          >
+            <div class="gallery-slides" id="modal-modal5-slides">
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 4"
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/lumo/day.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Lumo: vista actual de hábitos del día"
+                >
+                  <img
+                    src="./images/projects/lumo/day.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Lumo: vista actual de hábitos del día"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Lumo: vista actual de hábitos del día
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/lumo/welcome.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Bienvenida de la nueva experiencia Lumo"
+                >
+                  <img
+                    src="./images/projects/lumo/welcome.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Bienvenida de la nueva experiencia Lumo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Bienvenida de la nueva experiencia Lumo
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/lumo/plan.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Plan semanal y horarios reservados"
+                >
+                  <img
+                    src="./images/projects/lumo/plan.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Plan semanal y horarios reservados"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Plan semanal y horarios reservados
+                </figcaption>
+              </figure>
+              <figure
+                class="gallery-slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="4 de 4"
+                hidden
+              >
+                <a
+                  class="gallery-image"
+                  href="./images/projects/lumo/explore.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir imagen completa: Exploración de ideas y hábitos"
+                >
+                  <img
+                    src="./images/projects/lumo/explore.jpg"
+                    width="1280"
+                    height="720"
+                    alt="Exploración de ideas y hábitos"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption class="gallery-caption">
+                  Exploración de ideas y hábitos
+                </figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="-1"
+                aria-label="Imagen anterior"
+                aria-controls="modal-modal5-slides"
+              >
+                <span aria-hidden="true">←</span>
+              </button>
+              <span
+                class="gallery-count"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+                >1 / 4</span
+              >
+              <button
+                type="button"
+                class="gallery-arrow"
+                data-gallery-step="1"
+                aria-label="Imagen siguiente"
+                aria-controls="modal-modal5-slides"
+              >
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div
+              class="gallery-picker"
+              role="group"
+              aria-label="Elegir captura"
+            >
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="0"
+                aria-label="Mostrar captura 1: Lumo: vista actual de hábitos del día"
+                aria-controls="modal-modal5-slides"
+                aria-current="true"
+              >
+                <img
+                  src="./images/projects/lumo/day.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="1"
+                aria-label="Mostrar captura 2: Bienvenida de la nueva experiencia Lumo"
+                aria-controls="modal-modal5-slides"
+              >
+                <img
+                  src="./images/projects/lumo/welcome.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="2"
+                aria-label="Mostrar captura 3: Plan semanal y horarios reservados"
+                aria-controls="modal-modal5-slides"
+              >
+                <img
+                  src="./images/projects/lumo/plan.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="gallery-choice"
+                data-gallery-index="3"
+                aria-label="Mostrar captura 4: Exploración de ideas y hábitos"
+                aria-controls="modal-modal5-slides"
+              >
+                <img
+                  src="./images/projects/lumo/explore.jpg"
+                  alt=""
+                  width="128"
+                  height="72"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+            </div>
+            <p class="gallery-note">
+              Capturas de la versión local con datos de demostración. Pulsa una
+              imagen para verla completa.
+            </p>
+          </div>
 
           <div class="mb-6">
             <span
@@ -1049,13 +2903,12 @@
               Descripción del Proyecto
             </h3>
             <p class="text-gray-300 leading-relaxed text-sm md:text-base">
-              Construí un planificador diario y rastreador de hábitos
-              local-first integral diseñado como una Single Page Application
-              (SPA) optimizada para móviles. El sistema permite a los usuarios
-              estructurar sus rutinas mediante una línea de tiempo horaria
-              dinámica, calculando de forma persistente métricas de
-              gamificación, registros de rendimiento de hábitos e historial de
-              completaciones, todo del lado del cliente.
+              LifeOS evolucionó a Lumo, una aplicación de hábitos con una
+              interfaz renovada, un compañero animado y personalización inicial.
+              La experiencia actual organiza hábitos personales, planes
+              semanales, franjas de trabajo y sueño, y estadísticas calculadas
+              desde el historial. Los datos se guardan localmente con IndexedDB;
+              la aplicación funciona en navegador y Android con Capacitor.
             </p>
           </div>
 

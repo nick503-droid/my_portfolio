@@ -38,7 +38,17 @@ Los iconos de Font Awesome y dos logotipos de tecnologías todavía se cargan de
 
 ## Capturas y enlaces
 
-Se conservaron las capturas originales, con etiquetas que describen lo que muestran. La imagen del ERP corresponde a su acceso y la de LifeOS a su agenda. Para mostrar más funciones, sustituirlas por capturas reales con datos de demostración, sin información de clientes. El ERP mantiene su código privado; los otros proyectos enlazan a sus repositorios. No se han inventado demos ni métricas de resultados.
+Cada proyecto tiene un carrusel en su tarjeta y otro en su diálogo de detalles. Las flechas, los selectores y las teclas izquierda/derecha, Inicio y Fin permiten recorrer las imágenes. En pantallas táctiles se puede deslizar horizontalmente. La galería de detalles incluye miniaturas y enlaces a las capturas completas; al abrirla conserva la imagen elegida en la tarjeta. No hay reproducción automática.
+
+Las 19 capturas de `images/projects/` se tomaron el 25 de noviembre de 2026 desde los sistemas locales indicados por el propietario. `images/projects/captures.json` registra qué proyecto, ruta y descripción corresponden a cada imagen:
+
+- `recycling/`: inventario, ventas, cierre de caja y registro de ventas del ERP de Recicladora.
+- `nutri-frontend/`: inicio, catálogo, receta y colecciones de Recepi/frontend.
+- `nutri-backend/`: administración de recetas, categorías y editor de Recepi/backend. Este es el proyecto Nutri Time Backend, antes identificado como API de tareas.
+- `lumo/`: inicio, bienvenida, plan y exploración de la versión actual de Daily_Planner, ahora Lumo.
+- `time-tracker/`: monitoreo, historial de jornadas, empleados y exportación de nómina.
+
+La Recicladora y Time Tracker se ejecutaron en copias locales con bases SQLite de demostración; las aplicaciones originales y sus datos de producción se conservaron. Nutri Time usa su catálogo local de demostración. Para Lumo se creó una sesión de demostración en un origen independiente. Las capturas son pantallas reales, sin reconstruir interfaces ni inventar resultados de uso. El ERP mantiene su código privado; los otros proyectos enlazan a sus repositorios.
 
 ## Verificación
 

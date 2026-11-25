@@ -1,0 +1,155 @@
+{
+  "captured_on": "2026-11-25",
+  "method": "Browser screenshots of the local applications; demo data. Source projects were kept separate.",
+  "projects": [
+    {
+      "id": "modal1",
+      "name": "Nutri Time Frontend",
+      "source_project": "Recepi/frontend",
+      "images": [
+        {
+          "file": "nutri-frontend/home.jpg",
+          "route": "/",
+          "caption_es": "Presentación de Nutri Time",
+          "caption_en": "Nutri Time home page"
+        },
+        {
+          "file": "nutri-frontend/catalog.jpg",
+          "route": "/explore",
+          "caption_es": "Catálogo de recetas",
+          "caption_en": "Recipe catalog"
+        },
+        {
+          "file": "nutri-frontend/recipe.jpg",
+          "route": "/recipe/1",
+          "caption_es": "Detalle de una receta de demostración",
+          "caption_en": "Demo recipe details"
+        },
+        {
+          "file": "nutri-frontend/collections.jpg",
+          "route": "/collections",
+          "caption_es": "Colecciones y categorías",
+          "caption_en": "Recipe collections and categories"
+        }
+      ]
+    },
+    {
+      "id": "modal2",
+      "name": "Nutri Time Backend",
+      "source_project": "Recepi/backend",
+      "images": [
+        {
+          "file": "nutri-backend/recipes.jpg",
+          "route": "/recipes",
+          "caption_es": "Panel de administración de recetas",
+          "caption_en": "Recipe administration panel"
+        },
+        {
+          "file": "nutri-backend/categories.jpg",
+          "route": "/categories",
+          "caption_es": "Administración de categorías",
+          "caption_en": "Category management"
+        },
+        {
+          "file": "nutri-backend/editor.jpg",
+          "route": "/recipes/1/edit",
+          "caption_es": "Editor de recetas e integración de IA",
+          "caption_en": "Recipe editor and AI integration"
+        }
+      ]
+    },
+    {
+      "id": "modal3",
+      "name": "Recycling Center ERP",
+      "source_project": "Recicladora",
+      "images": [
+        {
+          "file": "recycling/inventory.jpg",
+          "route": "/productos",
+          "caption_es": "Gestión de inventario y materiales",
+          "caption_en": "Inventory and material management"
+        },
+        {
+          "file": "recycling/sales.jpg",
+          "route": "/ventas",
+          "caption_es": "Historial y resumen de ventas",
+          "caption_en": "Sales history and summary"
+        },
+        {
+          "file": "recycling/cash-closing.jpg",
+          "route": "/cuadre-diario",
+          "caption_es": "Cierre diario y conciliación de caja",
+          "caption_en": "Daily cash closing and reconciliation"
+        },
+        {
+          "file": "recycling/new-sale.jpg",
+          "route": "/ventas/create",
+          "caption_es": "Registro de ventas con detalle de productos",
+          "caption_en": "Sales entry with product details"
+        }
+      ]
+    },
+    {
+      "id": "modal4",
+      "name": "Enterprise WFM & Time Tracker",
+      "source_project": "Time Tracker/time-tracker",
+      "images": [
+        {
+          "file": "time-tracker/monitoring.jpg",
+          "route": "/admin",
+          "caption_es": "Monitoreo y reporte de tiempos",
+          "caption_en": "Time monitoring and reporting"
+        },
+        {
+          "file": "time-tracker/shift-history.jpg",
+          "route": "/admin/employee/3",
+          "caption_es": "Historial de jornadas y tiempos cobrables",
+          "caption_en": "Shift history and billable time"
+        },
+        {
+          "file": "time-tracker/employees.jpg",
+          "route": "/admin/employees",
+          "caption_es": "Directorio y gestión de empleados",
+          "caption_en": "Employee directory and management"
+        },
+        {
+          "file": "time-tracker/reports.jpg",
+          "route": "/admin/export",
+          "caption_es": "Centro de exportación de nómina",
+          "caption_en": "Payroll report export center"
+        }
+      ]
+    },
+    {
+      "id": "modal5",
+      "name": "LifeOS Daily Planner — Lumo",
+      "source_project": "Daily_Planner",
+      "images": [
+        {
+          "file": "lumo/day.jpg",
+          "route": "/inicio",
+          "caption_es": "Lumo: vista actual de hábitos del día",
+          "caption_en": "Lumo: current daily habits view"
+        },
+        {
+          "file": "lumo/welcome.jpg",
+          "route": "/bienvenida",
+          "caption_es": "Bienvenida de la nueva experiencia Lumo",
+          "caption_en": "Welcome to the new Lumo experience"
+        },
+        {
+          "file": "lumo/plan.jpg",
+          "route": "/mi-plan",
+          "caption_es": "Plan semanal y horarios reservados",
+          "caption_en": "Weekly plan and reserved time"
+        },
+        {
+          "file": "lumo/explore.jpg",
+          "route": "/explorar",
+          "caption_es": "Exploración de ideas y hábitos",
+          "caption_en": "Explore habit ideas"
+        }
+      ]
+    }
+  ]
+}
