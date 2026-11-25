@@ -196,12 +196,6 @@
           "caption_en": "AuditFlow home: activity logs, reports and administration"
         },
         {
-          "file": "auditflow/report-editor.png",
-          "view": "PC appearance fixture · Editor de reportes",
-          "caption_es": "Editor de reportes y evidencias multimedia · datos de prueba",
-          "caption_en": "Report editor and multimedia evidence · test data"
-        },
-        {
           "file": "auditflow/logs.png",
           "view": "PC appearance fixture · Editor de bitácoras",
           "caption_es": "Bitácoras diarias con niveles de urgencia y evidencias vinculadas",
@@ -212,24 +206,6 @@
           "view": "PC appearance fixture · Administrar reportes",
           "caption_es": "Directorio de reportes y borradores con filtros por nombre y restaurante",
           "caption_en": "Report and draft directory with name and restaurant filters"
-        },
-        {
-          "file": "auditflow/log-search.png",
-          "view": "PC appearance fixture · Buscar bitácoras",
-          "caption_es": "Búsqueda de bitácoras por fecha, mes o año",
-          "caption_en": "Search activity logs by date, month or year"
-        },
-        {
-          "file": "auditflow/log-detail.png",
-          "view": "PC appearance fixture · Detalle de bitácoras",
-          "caption_es": "Detalle de anotaciones, autor, urgencia y acceso a evidencias",
-          "caption_en": "Entry details, author, urgency and evidence access"
-        },
-        {
-          "file": "auditflow/evidence-viewer.png",
-          "view": "PC appearance fixture · Detalle de bitácoras · Visor de evidencias",
-          "caption_es": "Visor de imágenes y videos adjuntos con selección de archivos",
-          "caption_en": "Attached image and video viewer with file selection"
         },
         {
           "file": "auditflow/system.png",
