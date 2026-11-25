@@ -1,6 +1,6 @@
 {
   "captured_on": "2026-11-25",
-  "method": "Browser screenshots of the local applications; demo data. Source projects were kept separate.",
+  "method": "Real screenshots of local browser and Windows applications. Demo data or original preview scenes; source projects kept separate.",
   "projects": [
     {
       "id": "modal1",
@@ -150,6 +150,123 @@
           "caption_en": "Explore habit ideas"
         }
       ]
+    },
+    {
+      "id": "modal6",
+      "name": "Milo English Club",
+      "source_project": "English",
+      "images": [
+        {
+          "file": "milo/study.jpg",
+          "route": "/#study",
+          "caption_es": "Mi estudio: práctica diaria y guía de aprendizaje",
+          "caption_en": "My study: daily practice and learning guide"
+        },
+        {
+          "file": "milo/explore.jpg",
+          "route": "/#learn",
+          "caption_es": "Exploración de temas de vocabulario",
+          "caption_en": "Explore vocabulary topics"
+        },
+        {
+          "file": "milo/grammar.jpg",
+          "route": "/#study",
+          "view": "Gramática · Ideas con forma",
+          "caption_es": "Plan personal y biblioteca de gramática",
+          "caption_en": "Personal grammar plan and library"
+        },
+        {
+          "file": "milo/games.jpg",
+          "route": "/#games",
+          "caption_es": "Juegos de vocabulario, frases y escucha",
+          "caption_en": "Vocabulary, sentence and listening games"
+        }
+      ],
+      "capture_context": "Real screenshots of web version 0.6 using a demo session. Select an image to view it full size."
+    },
+    {
+      "id": "modal7",
+      "name": "AuditFlow",
+      "source_project": "auditflow",
+      "images": [
+        {
+          "file": "auditflow/report-editor.png",
+          "view": "PC appearance fixture · Editor de reportes",
+          "caption_es": "Editor de reportes y evidencias multimedia · datos de prueba",
+          "caption_en": "Report editor and multimedia evidence · test data"
+        },
+        {
+          "file": "auditflow/system.png",
+          "view": "PC appearance fixture · Sistema",
+          "caption_es": "Administración de usuarios y permisos · datos de prueba",
+          "caption_en": "User and permission administration · test data"
+        }
+      ],
+      "capture_context": "Real PC client interface in test mode, using fictional data and simulated services without a server connection. Select an image to view it full size."
+    },
+    {
+      "id": "modal8",
+      "name": "Abasto",
+      "source_project": "Inventory_Control",
+      "images": [
+        {
+          "file": "abasto/dashboard.jpg",
+          "route": "/",
+          "caption_es": "Resumen de operación, existencias y pedidos",
+          "caption_en": "Operations, stock and order overview"
+        },
+        {
+          "file": "abasto/inventory.jpg",
+          "route": "/inventario",
+          "caption_es": "Inventario de artículos por restaurante",
+          "caption_en": "Item inventory by restaurant"
+        },
+        {
+          "file": "abasto/orders.jpg",
+          "route": "/pedidos",
+          "caption_es": "Pedidos por sucursal y estado de entrega",
+          "caption_en": "Orders by branch and delivery status"
+        },
+        {
+          "file": "abasto/order-detail.jpg",
+          "route": "/pedidos/4",
+          "caption_es": "Seguimiento de un pedido y confirmación de recepción",
+          "caption_en": "Order tracking and receipt confirmation"
+        }
+      ],
+      "capture_context": "Real screenshots using a separate SQLite demo database and sample data. Select an image to view it full size."
+    },
+    {
+      "id": "modal9",
+      "name": "ISLA",
+      "source_project": "Wallpaper",
+      "images": [
+        {
+          "file": "isla/studio.png",
+          "view": "Colección original · El molino del arroyo",
+          "caption_es": "Estudio 3D: El molino del arroyo y controles de ambiente",
+          "caption_en": "3D studio: Streamside Mill and atmosphere controls"
+        },
+        {
+          "file": "isla/editor.png",
+          "view": "Editor de escenas",
+          "caption_es": "Editor de escenas con biblioteca de piezas e inspector",
+          "caption_en": "Scene editor with asset library and inspector"
+        },
+        {
+          "file": "isla/terrain.png",
+          "view": "Editor de escenas · Terreno",
+          "caption_es": "Herramientas para modelar el terreno de la isla",
+          "caption_en": "Island terrain sculpting tools"
+        },
+        {
+          "file": "isla/collection.png",
+          "view": "Colección original · La plaza del mercado",
+          "caption_es": "Colección original: La plaza del mercado",
+          "caption_en": "Original collection: Market Square"
+        }
+      ],
+      "capture_context": "Screenshots of the native ISLA application, preview version 0.6.1. Select an image to view it full size."
     }
   ]
 }

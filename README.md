@@ -40,15 +40,19 @@ Los iconos de Font Awesome y dos logotipos de tecnologías todavía se cargan de
 
 Cada tarjeta muestra una sola imagen de portada. Al pulsar la portada o «Ver detalles» se abre el proyecto con su carrusel, siempre desde la primera captura. Los controles semitransparentes, las miniaturas y las teclas izquierda/derecha, Inicio y Fin permiten recorrer las imágenes. En pantallas táctiles se puede deslizar horizontalmente. Cada imagen del carrusel enlaza a la captura completa. No hay reproducción automática.
 
-Las 19 capturas de `images/projects/` se tomaron el 25 de noviembre de 2026 desde los sistemas locales indicados por el propietario. `images/projects/captures.json` registra qué proyecto, ruta y descripción corresponden a cada imagen:
+Las 33 capturas de `images/projects/` se tomaron el 25 de noviembre de 2026 desde los nueve proyectos locales indicados por el propietario. `images/projects/captures.json` registra qué proyecto, ruta o vista y descripción corresponden a cada imagen:
 
 - `recycling/`: inventario, ventas, cierre de caja y registro de ventas del ERP de Recicladora.
 - `nutri-frontend/`: inicio, catálogo, receta y colecciones de Recepi/frontend.
 - `nutri-backend/`: administración de recetas, categorías y editor de Recepi/backend. Este es el proyecto Nutri Time Backend, antes identificado como API de tareas.
 - `lumo/`: inicio, bienvenida, plan y exploración de la versión actual de Daily_Planner, ahora Lumo.
 - `time-tracker/`: monitoreo, historial de jornadas, empleados y exportación de nómina.
+- `milo/`: estudio diario, vocabulario, gramática y juegos de Milo English Club (`English`), prototipo web y Android 0.6.
+- `auditflow/`: editor de reportes y administración del cliente PC de AuditFlow. Se usó su fixture de apariencia con interfaces reales, datos ficticios y servicios simulados, sin conexión a la API.
+- `abasto/`: resumen, inventario, pedidos y seguimiento de entregas de Abasto (`Inventory_Control`), con una base SQLite independiente creada desde su semilla de demostración.
+- `isla/`: estudio, editor de escenas, terreno y colección original de ISLA (`Wallpaper`), aplicación nativa de Windows en versión preliminar 0.6.1.
 
-La Recicladora y Time Tracker se ejecutaron en copias locales con bases SQLite de demostración; las aplicaciones originales y sus datos de producción se conservaron. Nutri Time usa su catálogo local de demostración. Para Lumo se creó una sesión de demostración en un origen independiente. Las capturas son pantallas reales, sin reconstruir interfaces ni inventar resultados de uso. El ERP mantiene su código privado; los otros proyectos enlazan a sus repositorios.
+La Recicladora y Time Tracker se ejecutaron en copias locales con bases SQLite de demostración; las aplicaciones originales y sus datos de producción se conservaron. Nutri Time usa su catálogo local de demostración. Para Lumo y Milo se crearon sesiones de demostración en orígenes independientes. Las capturas son pantallas reales, sin reconstruir interfaces ni inventar resultados de uso. Las fichas distinguen los prototipos y las vistas con servicios simulados. Solo se incluyen enlaces de código verificados: no se inventan repositorios para los proyectos sin una URL pública conocida.
 
 ## Verificación
 
